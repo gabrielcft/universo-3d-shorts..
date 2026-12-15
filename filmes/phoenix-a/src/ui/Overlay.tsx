@@ -101,11 +101,10 @@ const LightTimeline: React.FC<{ t: number }> = ({ t }) => {
   if (o <= 0) return null;
   const p = ease.inOut(clamp01((t - a - 0.3) / (E('luz') - a - 0.2)));
   // escala: -6 bi .. 0 (hoje)
-  const X = (gy: number) => 60 + ((gy + 6) / 6) * 820;
+  const X = (gy: number) => 110 + ((gy + 6) / 6) * 740;
   const marks: [number, string, string, string][] = [
     [-5.8, 'A LUZ PARTE', 'de Phoenix A', C.cyan],
-    [-4.6, 'NASCE O SOL', '', C.gold],
-    [-4.5, 'NASCE A TERRA', '', '#7cff8a'],
+    [-4.6, 'NASCEM O SOL', 'e a Terra', C.gold],
     [0, 'HOJE', 'a luz chega', C.white],
   ];
   const photon = X(-5.8) + (X(0) - X(-5.8)) * p;
@@ -117,13 +116,13 @@ const LightTimeline: React.FC<{ t: number }> = ({ t }) => {
       <div style={{ position: 'absolute', left: photon - 14, top: 238, width: 28, height: 28, borderRadius: 14, background: C.cyan, boxShadow: `0 0 30px ${C.cyan}, 0 0 60px ${C.cyan}` }} />
       {marks.map(([gy, lab, sub, col], i) => {
         const show = clamp01((photon - X(gy) + 40) / 40);
-        const up = i % 2 === 0;
+        const up = i !== 1;
         return (
           <div key={i} style={{ position: 'absolute', left: X(gy), top: up ? 110 : 280, transform: 'translateX(-50%)', textAlign: 'center', opacity: i === 0 ? 1 : show }}>
             {!up && <div style={{ width: 3, height: 26, background: col, margin: '0 auto 8px' }} />}
-            <div style={{ fontFamily: HEAD, fontSize: 40, color: col, whiteSpace: 'nowrap' }}>{gy === 0 ? '0' : `${gy.toString().replace('.', ',')}`}</div>
-            <div style={{ fontFamily: MONO, fontSize: 22, color: C.white, whiteSpace: 'nowrap' }}>{lab}</div>
-            {sub && <div style={{ fontFamily: BODY, fontSize: 22, color: C.dim, whiteSpace: 'nowrap' }}>{sub}</div>}
+            <div style={{ fontFamily: HEAD, fontSize: 46, color: col, whiteSpace: 'nowrap' }}>{gy === 0 ? 'HOJE' : `${gy.toString().replace('.', ',')} bi`}</div>
+            <div style={{ fontFamily: MONO, fontSize: 24, color: C.white, whiteSpace: 'nowrap' }}>{gy === 0 ? '' : lab}</div>
+            {sub && <div style={{ fontFamily: BODY, fontSize: 24, color: C.dim, whiteSpace: 'nowrap' }}>{sub}</div>}
             {up && <div style={{ width: 3, height: 26, background: col, margin: '8px auto 0' }} />}
           </div>
         );
@@ -245,7 +244,7 @@ const Mystery: React.FC<{ t: number }> = ({ t }) => {
           </div>
           {/* outras estimativas: bem menores */}
           <div style={{ position: 'absolute', left: L(9.2), width: (L(10.6) - L(9.2)) * smallK, top: 214, height: 38, borderRadius: 19, background: 'rgba(79,227,255,.25)', border: `2px solid ${C.cyan}`, opacity: smallK }} />
-          <div style={{ position: 'absolute', left: L(9.2), top: 140, fontFamily: BODY, fontSize: 30, fontWeight: 800, color: C.cyan, opacity: smallK }}>outras estimativas: bem menores</div>
+          <div style={{ position: 'absolute', left: 40, top: 330, fontFamily: BODY, fontSize: 30, fontWeight: 800, color: C.cyan, opacity: smallK }}>← outras estimativas:<br />bem menores</div>
         </div>
       </Enter>
     </>

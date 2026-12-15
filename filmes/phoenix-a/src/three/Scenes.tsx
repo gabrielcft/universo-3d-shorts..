@@ -87,16 +87,16 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       let dist: number, el: number, az: number;
       if (shot.id === 'cluster') { dist = keys(L, [[0, 700], [2.2, 230]], ease.outExpo); el = 0.25; az = 0.3 + L * 0.03; }
       else if (shot.id === 'cluster-dim') { dist = 230 + L * 4; el = 0.25; az = 0.4 + L * 0.03; }
-      else { dist = keys(L, [[0, 240], [E('curioso') - B('curioso') + 0.4, 70]], ease.inOut); el = 0.18; az = 1.2 + L * 0.05; }
+      else { dist = keys(L, [[0, 240], [E('curioso') - B('curioso') + 0.4, 120]], ease.inOut); el = 0.18; az = 1.2 + L * 0.05; }
       return (
         <>
           <Cam pos={orbit(dist, el, az)} target={[0, 0, 0]} fov={50} far={100000} />
           <Particles data={deep} t={t} opacity={dim} />
-          <Particles data={cl} t={t} opacity={dim} />
+          <Particles data={cl} t={t} opacity={0.7 * dim} />
           <Glow size={210} color="#7a4dff" opacity={0.16 * dim} fall={3} />
           <Glow size={110} color="#ff9fe0" opacity={0.1 * dim} fall={4} />
-          <Glow size={26} color="#ffe3b0" opacity={0.95 * dim} fall={6} />
-          <Glow size={8} color="#ffffff" opacity={0.9 * dim} fall={8} />
+          <Glow size={26} color="#ffe3b0" opacity={0.6 * dim} fall={6} />
+          <Glow size={8} color="#ffffff" opacity={0.6 * dim} fall={8} />
         </>
       );
     }
@@ -104,11 +104,11 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
     // ---------------- 03 · O TAMANHO ----------------
     case 'scale': {
       // zoom logarítmico: de colado em Sgr A* (minúsculo) até ver o horizonte gigante de Phoenix A
-      const SGR: V3 = [-16, 0, 0];
+      const SGR: V3 = [-34, 0, 0];
       const RPH = 10, RSGR = RPH * (4.3e6 / 1e11);
-      const p = phase(t, B('sgr') + 0.6, W('vezes', 'dezenas') + 0.2, ease.inOut);
-      const d = Math.exp(lerp(Math.log(RSGR * 9), Math.log(70), p));
-      const target: V3 = [lerp(SGR[0], -4, p), 0, 0];
+      const p = phase(t, E('sgr') - 0.4, W('vezes', 'massivo') + 0.2, ease.inOut);
+      const d = Math.exp(lerp(Math.log(RSGR * 9), Math.log(95), p));
+      const target: V3 = [lerp(SGR[0], -12, p), 0, 0];
       const neptune = RPH * (30 / 1970);
       return (
         <>
@@ -148,13 +148,13 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
           <Particles data={shell} t={t} twinkle={1} opacity={0.6} />
           <Particles data={deep} t={t} opacity={0.5} />
           {/* galáxia elíptica gigante central */}
-          <Glow size={70} color="#ffcf9a" opacity={0.42} fall={3.5} />
-          <Glow size={28} color="#ffe6c4" opacity={0.8} fall={5} />
-          <Glow size={6} color="#ffffff" opacity={1} fall={8} />
+          <Glow size={70} color="#ffcf9a" opacity={0.22} fall={3.5} />
+          <Glow size={26} color="#ffe6c4" opacity={0.42} fall={5} />
+          <Glow size={5} color="#ffffff" opacity={0.8} fall={8} />
           {/* gás quente do aglomerado */}
-          <Glow size={160} color="#6f4dff" opacity={0.12} fall={2.5} />
-          {(shot.id === 'galaxy' || shot.id === 'cooling') && <Particles data={knots} t={t} twinkle={0.6} />}
-          {shot.id === 'cooling' && <Particles data={knotsLate} t={t} twinkle={0.6} />}
+          <Glow size={160} color="#6f4dff" opacity={0.08} fall={2.5} />
+          {(shot.id === 'galaxy' || shot.id === 'cooling') && <Particles data={knots} t={t} twinkle={0.6} opacity={0.55} />}
+          {shot.id === 'cooling' && <Particles data={knotsLate} t={t} twinkle={0.6} opacity={0.55} />}
           {jets > 0 && <Jet t={t} length={40} width={1.1} opacity={jets} />}
           {bub > 0 && (
             <>

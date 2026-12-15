@@ -28,7 +28,7 @@ export const Film: React.FC = () => {
   const fadeOut = clamp01((VO_END + TAIL - t) / 1.2);
   const shot = shotAt(t);
   const isBH = shot.id.startsWith('bh');
-  const bloom = isBH ? 0.38 : 0.9;
+  const bloom = isBH ? 0.38 : 0.6;
 
   return (
     <AbsoluteFill style={{ background: '#000' }}>
