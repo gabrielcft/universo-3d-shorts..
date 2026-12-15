@@ -1,0 +1,54 @@
+# Phoenix A — roteiro da narração (uma frase por cena, palavra por palavra).
+# "Fínix Á" é só a grafia para a voz pronunciar certo; a legenda mostra "Phoenix A".
+titulo: "Phoenix A — o buraco negro que pode ter 100 bilhões de sóis"
+voicestudio:
+  idioma: pt
+cenas:
+  # [ABERTURA]
+  - id: imagine
+    texto: "Imagine um buraco negro tão gigantesco que poderia ter a massa de cem bilhões de sóis."
+  - id: monstro
+    texto: "Um monstro cósmico tão colossal que, se as estimativas mais extremas estiverem corretas, seria um dos maiores buracos negros já imaginados pelos cientistas."
+  - id: nome
+    texto: "Seu nome é Fínix Á."
+  # [ONDE ELE ESTÁ]
+  - id: onde
+    texto: "Fínix Á está localizado no centro de um enorme aglomerado de galáxias, chamado Aglomerado de Fínix, a aproximadamente cinco vírgula oito bilhões de anos-luz da Terra."
+  - id: luz
+    texto: "Isso significa que a luz que observamos desse lugar começou sua viagem antes mesmo de a Terra existir."
+  # [DIMENSÃO]
+  - id: massa
+    texto: "Mas o que realmente impressiona é sua possível massa."
+  - id: cem
+    texto: "Algumas estimativas sugerem que esse buraco negro pode ter aproximadamente cem bilhões de vezes a massa do nosso Sol."
+  - id: sgr
+    texto: "Para ter uma ideia, o buraco negro supermassivo no centro da Via Láctea possui cerca de quatro milhões de massas solares."
+  - id: vezes
+    texto: "Ou seja, na estimativa mais extrema, Fínix Á seria dezenas de milhares de vezes mais massivo!"
+  # [ESTRELAS]
+  - id: curioso
+    texto: "E existe algo ainda mais curioso nesse lugar."
+  - id: formacao
+    texto: "O Aglomerado de Fínix apresenta uma atividade extraordinária de formação de estrelas."
+  - id: quinhentas
+    texto: "Estudos observaram que sua galáxia central chegou a formar aproximadamente quinhentas estrelas com a massa do Sol por ano."
+  - id: rapido
+    texto: "Isso é centenas de vezes mais rápido do que acontece na nossa Via Láctea!"
+  # [PODER]
+  - id: jatos
+    texto: "Normalmente, os buracos negros supermassivos liberam enormes quantidades de energia através de jatos e explosões, aquecendo o gás ao redor e dificultando a formação de novas estrelas."
+  - id: resfria
+    texto: "Mas, no Aglomerado de Fínix, esse mecanismo não consegue impedir completamente o resfriamento do gás."
+  - id: ativa
+    texto: "O resultado é uma região extremamente ativa, onde o material pode esfriar e alimentar o nascimento de novas estrelas."
+  # [MISTÉRIO]
+  - id: detalhe
+    texto: "Mas existe um detalhe importante: os cientistas ainda não sabem exatamente qual é a massa de Fínix Á."
+  - id: extrema
+    texto: "Os cem bilhões de sóis são uma estimativa extrema, baseada em modelos teóricos, e não uma medição direta."
+  - id: menores
+    texto: "Algumas outras estimativas apontam para valores muito menores."
+  - id: fascinante
+    texto: "E talvez essa seja a parte mais impressionante: mesmo sem conhecermos seu tamanho exato, Fínix Á continua sendo um dos objetos mais fascinantes do Universo."
+  - id: final
+    texto: "Afinal, quantos monstros cósmicos desse tamanho ainda estão escondidos nas profundezas do espaço?"
