@@ -33,7 +33,7 @@ export const Film: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <ThreeCanvas width={width} height={height} dpr={DPR} gl={{ antialias: false, powerPreference: 'high-performance' }}>
+      <ThreeCanvas width={width} height={height} dpr={DPR} gl={{ antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: true }}>
         <Scenes t={t} />
         <Post t={t} bloom={bloom} threshold={isStar ? 0.86 : 0.8} radius={isStar ? 0.4 : 0.55} fade={fadeIn * fadeOut} />
       </ThreeCanvas>

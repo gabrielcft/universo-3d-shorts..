@@ -1,5 +1,5 @@
 // Peças 3D reutilizáveis: câmera, partículas (estrelas/galáxias), brilhos, cascas e feixes.
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { useThree } from '@react-three/fiber';
 
@@ -73,6 +73,7 @@ export const Particles: React.FC<{ data: ParticleData; t: number; opacity?: numb
     });
     return { geo, mat };
   }, [data]);
+  useEffect(() => () => { geo.dispose(); mat.dispose(); }, [geo, mat]);
   if (dynamic) for (const k of ['position', 'aColor', 'aSize']) (geo.getAttribute(k) as THREE.BufferAttribute).needsUpdate = true;
   const cam = camera as THREE.PerspectiveCamera;
   mat.uniforms.uTime.value = t;

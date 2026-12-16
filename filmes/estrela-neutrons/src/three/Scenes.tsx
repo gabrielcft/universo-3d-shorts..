@@ -3,7 +3,7 @@ import React, { useMemo } from 'react';
 import { Cam, Particles, Glow, Shell, V3 } from './kit';
 import { Star, Sky } from './Star';
 import { Ball, NeutronStar, SugarCube, Grid, cityLights, makeEjecta, ejectaAt, ShockRing } from './objects';
-import { milkyWay, deepField } from './cosmos';
+import { milkyWay, deepField, starShell } from './cosmos';
 import { B, E, W, keys, phase, lerp, ease, clamp01, VO_END } from '../timeline';
 
 const orbit = (dist: number, el: number, az: number, target: V3 = [0, 0, 0]): V3 => [
@@ -59,6 +59,8 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
   const mw = useMemo(() => milkyWay(), []);
   const deep = useMemo(() => deepField(), []);
   const city = useMemo(() => cityLights(), []);
+  // fundo estrelado em pontos: nas cenas com partículas o céu do shader da estrela deixava a imagem preta
+  const stars = useMemo(() => starShell(6000, 700), []);
   const ej = useMemo(() => makeEjecta(), []);
   const shot = shotAt(t);
   const L = shot.local;
@@ -77,7 +79,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       return (
         <>
           <Cam pos={orbit(80 - L * 2, 0.62, 0.9 + L * 0.04)} target={[2, 0, -1]} fov={50} />
-          <Sky t={t} sky={0.25} />
+          <Particles data={stars} t={t} opacity={0.7} twinkle={0.3} />
           <Particles data={mw} t={t} opacity={0.32} twinkle={0.3} />
           <Glow position={[0, 0, 0]} size={16} color="#ffd9a0" opacity={0.25} fall={5} />
           <Glow position={p} size={2 + 14 * sn * decay} color="#ffffff" opacity={1.2 * sn * decay} fall={7} />
@@ -199,7 +201,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       return (
         <>
           <Cam pos={add(orbit(dist, 0.22, az), shake(t, core * 0.9))} target={[0, 0, 0]} fov={52} />
-          {u < 0.12 ? <Star t={t} R={10 * (1 - 0.15 * phase(t, B('supernova'), BOOM()))} bright={0.8 + 4 * phase(t, B('supernova'), BOOM(), ease.in)} sky={0.22} exposure={1 + pre} /> : <Sky t={t} sky={0.22} />}
+          {u <= 0 ? <Star t={t} R={10 * (1 - 0.15 * phase(t, B('supernova'), BOOM()))} bright={0.8 + 4 * phase(t, B('supernova'), BOOM(), ease.in)} sky={0.22} exposure={1 + pre} /> : <Particles data={stars} t={t} opacity={0.7} twinkle={0.3} />}
           {u > 0 && <Particles data={data} t={t} opacity={1} dynamic maxPx={120} />}
           {u > 0 && <Shell radius={shellR} color="#ff9a6b" opacity={shellO} power={2.2} />}
           {u > 0 && <Shell radius={shellR * 0.78} color="#7fb6ff" opacity={shellO * 0.6} power={3} />}
@@ -241,7 +243,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       return (
         <>
           <Cam pos={orbit(dist, 0.72, 0.2 + L * 0.03, [0, 4, 0])} target={[0, 4, 0]} fov={48} />
-          <Sky t={t} sky={0.15} />
+          <Particles data={stars} t={t} opacity={0.5} twinkle={0.3} />
           <Particles data={city} t={t} opacity={1} twinkle={0.2} />
           <ShockRing radius={10} opacity={ring * 0.9} rotation={[-Math.PI / 2, 0, 0]} color="#4fe3ff" />
           <NeutronStar t={t} position={[0, 14, 0]} radius={10 * appear} spin={t * 0.6} glow={0.15} opacity={clamp01(appear)} />
@@ -266,7 +268,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       return (
         <>
           <Cam pos={orbit(dist, 0.16 + out * 0.3, 0.9 + t * 0.02)} target={[0, 0, 0]} fov={50} />
-          <Sky t={t} sky={0.25} />
+          <Particles data={stars} t={t} opacity={0.7} twinkle={0.3} />
           {out > 0.2 && <Particles data={deep} t={t} opacity={clamp01((out - 0.2) * 2) * 0.8} />}
           <NeutronStar t={t} spin={t * 4.2} tilt={0.5} field={0.6 * (1 - out)} beams={beams} />
         </>
