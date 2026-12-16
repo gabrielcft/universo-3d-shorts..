@@ -1,0 +1,2074 @@
+{
+"words": [
+{
+"text": "Hoje",
+"start": 0.0,
+"end": 0.24,
+"p": 0.899
+},
+{
+"text": "vamos",
+"start": 0.24,
+"end": 0.46,
+"p": 0.89
+},
+{
+"text": "ensinar",
+"start": 0.46,
+"end": 0.86,
+"p": 0.988
+},
+{
+"text": "uma",
+"start": 0.86,
+"end": 1.04,
+"p": 0.929
+},
+{
+"text": "receita",
+"start": 1.04,
+"end": 1.46,
+"p": 0.992
+},
+{
+"text": "um",
+"start": 1.46,
+"end": 1.66,
+"p": 0.958
+},
+{
+"text": "pouquinho",
+"start": 1.66,
+"end": 2.14,
+"p": 0.879
+},
+{
+"text": "diferente,",
+"start": 2.14,
+"end": 2.58,
+"p": 0.994
+},
+{
+"text": "como",
+"start": 3.18,
+"end": 3.42,
+"p": 0.938
+},
+{
+"text": "preparar",
+"start": 3.42,
+"end": 3.96,
+"p": 0.99
+},
+{
+"text": "uma",
+"start": 3.96,
+"end": 4.1,
+"p": 0.993
+},
+{
+"text": "estrela",
+"start": 4.1,
+"end": 4.64,
+"p": 0.992
+},
+{
+"text": "de",
+"start": 4.64,
+"end": 4.8,
+"p": 0.997
+},
+{
+"text": "nêutrons.",
+"start": 4.8,
+"end": 5.42,
+"p": 0.77
+},
+{
+"text": "Você",
+"start": 5.96,
+"end": 6.16,
+"p": 0.981
+},
+{
+"text": "vai",
+"start": 6.16,
+"end": 6.26,
+"p": 0.973
+},
+{
+"text": "precisar",
+"start": 6.26,
+"end": 6.74,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 6.74,
+"end": 6.86,
+"p": 0.99
+},
+{
+"text": "uma",
+"start": 6.86,
+"end": 6.96,
+"p": 0.99
+},
+{
+"text": "estrela",
+"start": 6.96,
+"end": 7.34,
+"p": 0.996
+},
+{
+"text": "gigante,",
+"start": 7.34,
+"end": 7.96,
+"p": 0.99
+},
+{
+"text": "muita",
+"start": 8.22,
+"end": 8.64,
+"p": 0.99
+},
+{
+"text": "gravidade,",
+"start": 8.64,
+"end": 9.28,
+"p": 0.967
+},
+{
+"text": "e",
+"start": 9.66,
+"end": 9.68,
+"p": 0.937
+},
+{
+"text": "uma",
+"start": 9.68,
+"end": 9.78,
+"p": 0.989
+},
+{
+"text": "explosão",
+"start": 9.78,
+"end": 10.2,
+"p": 0.998
+},
+{
+"text": "tão",
+"start": 10.2,
+"end": 10.54,
+"p": 0.998
+},
+{
+"text": "poderosa",
+"start": 10.54,
+"end": 11.16,
+"p": 0.999
+},
+{
+"text": "que",
+"start": 11.16,
+"end": 11.32,
+"p": 0.898
+},
+{
+"text": "pode",
+"start": 11.32,
+"end": 11.52,
+"p": 0.994
+},
+{
+"text": "ofuscar",
+"start": 11.52,
+"end": 11.94,
+"p": 0.896
+},
+{
+"text": "uma",
+"start": 11.94,
+"end": 12.1,
+"p": 0.972
+},
+{
+"text": "galáxia",
+"start": 12.1,
+"end": 12.6,
+"p": 0.979
+},
+{
+"text": "inteira.",
+"start": 12.6,
+"end": 13.2,
+"p": 0.994
+},
+{
+"text": "Então,",
+"start": 13.54,
+"end": 13.86,
+"p": 0.957
+},
+{
+"text": "pegue",
+"start": 14.16,
+"end": 14.36,
+"p": 0.987
+},
+{
+"text": "seu",
+"start": 14.36,
+"end": 14.54,
+"p": 0.906
+},
+{
+"text": "avental",
+"start": 14.54,
+"end": 14.84,
+"p": 0.715
+},
+{
+"text": "e",
+"start": 14.84,
+"end": 15.18,
+"p": 0.874
+},
+{
+"text": "vamos",
+"start": 15.18,
+"end": 15.4,
+"p": 0.991
+},
+{
+"text": "começar.",
+"start": 15.4,
+"end": 15.76,
+"p": 0.998
+},
+{
+"text": "Primeiro,",
+"start": 16.3,
+"end": 16.74,
+"p": 0.974
+},
+{
+"text": "separe",
+"start": 17.06,
+"end": 17.36,
+"p": 0.847
+},
+{
+"text": "os",
+"start": 17.36,
+"end": 17.48,
+"p": 0.993
+},
+{
+"text": "ingredientes.",
+"start": 17.48,
+"end": 18.16,
+"p": 0.997
+},
+{
+"text": "Uma",
+"start": 18.5,
+"end": 18.64,
+"p": 0.983
+},
+{
+"text": "estrela",
+"start": 18.64,
+"end": 19.08,
+"p": 0.998
+},
+{
+"text": "com",
+"start": 19.08,
+"end": 19.24,
+"p": 0.989
+},
+{
+"text": "pelo",
+"start": 19.24,
+"end": 19.52,
+"p": 0.982
+},
+{
+"text": "menos",
+"start": 19.52,
+"end": 19.82,
+"p": 0.999
+},
+{
+"text": "8",
+"start": 19.82,
+"end": 20.28,
+"p": 0.72
+},
+{
+"text": "vezes",
+"start": 20.28,
+"end": 20.68,
+"p": 0.947
+},
+{
+"text": "a",
+"start": 20.68,
+"end": 20.94,
+"p": 0.994
+},
+{
+"text": "massa",
+"start": 20.94,
+"end": 21.16,
+"p": 0.993
+},
+{
+"text": "do",
+"start": 21.16,
+"end": 21.34,
+"p": 0.991
+},
+{
+"text": "nosso",
+"start": 21.34,
+"end": 21.52,
+"p": 0.988
+},
+{
+"text": "sol,",
+"start": 21.52,
+"end": 21.86,
+"p": 0.475
+},
+{
+"text": "alguns",
+"start": 22.14,
+"end": 22.44,
+"p": 0.988
+},
+{
+"text": "milhões",
+"start": 22.44,
+"end": 22.88,
+"p": 0.988
+},
+{
+"text": "de",
+"start": 22.88,
+"end": 23.34,
+"p": 0.998
+},
+{
+"text": "anos",
+"start": 23.34,
+"end": 23.56,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 23.56,
+"end": 23.72,
+"p": 0.998
+},
+{
+"text": "cozimento",
+"start": 23.72,
+"end": 24.08,
+"p": 0.984
+},
+{
+"text": "nuclear,",
+"start": 24.08,
+"end": 24.56,
+"p": 0.956
+},
+{
+"text": "uma",
+"start": 25.0,
+"end": 25.12,
+"p": 0.997
+},
+{
+"text": "quantidade",
+"start": 25.12,
+"end": 25.48,
+"p": 0.998
+},
+{
+"text": "absurda",
+"start": 25.48,
+"end": 26.66,
+"p": 0.989
+},
+{
+"text": "de",
+"start": 26.66,
+"end": 26.8,
+"p": 0.997
+},
+{
+"text": "gravidade,",
+"start": 26.8,
+"end": 27.32,
+"p": 0.994
+},
+{
+"text": "e",
+"start": 27.32,
+"end": 27.78,
+"p": 0.283
+},
+{
+"text": "por",
+"start": 27.78,
+"end": 27.96,
+"p": 0.754
+},
+{
+"text": "último,",
+"start": 27.96,
+"end": 28.28,
+"p": 0.979
+},
+{
+"text": "uma",
+"start": 28.52,
+"end": 28.66,
+"p": 0.975
+},
+{
+"text": "pitada",
+"start": 28.66,
+"end": 29.24,
+"p": 0.994
+},
+{
+"text": "de",
+"start": 29.24,
+"end": 29.46,
+"p": 0.995
+},
+{
+"text": "ferro",
+"start": 29.46,
+"end": 29.74,
+"p": 0.998
+},
+{
+"text": "no",
+"start": 29.74,
+"end": 29.86,
+"p": 0.991
+},
+{
+"text": "núcleo.",
+"start": 29.86,
+"end": 30.26,
+"p": 0.995
+},
+{
+"text": "Atenção!",
+"start": 30.56,
+"end": 31.08,
+"p": 0.789
+},
+{
+"text": "Não",
+"start": 31.52,
+"end": 31.72,
+"p": 0.941
+},
+{
+"text": "tente",
+"start": 31.72,
+"end": 32.1,
+"p": 0.996
+},
+{
+"text": "reproduzir",
+"start": 32.1,
+"end": 32.72,
+"p": 0.989
+},
+{
+"text": "essa",
+"start": 32.72,
+"end": 32.88,
+"p": 0.909
+},
+{
+"text": "receita",
+"start": 32.88,
+"end": 33.26,
+"p": 0.998
+},
+{
+"text": "em",
+"start": 33.26,
+"end": 33.36,
+"p": 0.998
+},
+{
+"text": "casa.",
+"start": 33.36,
+"end": 33.66,
+"p": 1.0
+},
+{
+"text": "Você",
+"start": 33.94,
+"end": 34.12,
+"p": 0.961
+},
+{
+"text": "provavelmente",
+"start": 34.12,
+"end": 34.96,
+"p": 0.997
+},
+{
+"text": "não",
+"start": 34.96,
+"end": 35.26,
+"p": 0.993
+},
+{
+"text": "tem",
+"start": 35.26,
+"end": 35.58,
+"p": 0.949
+},
+{
+"text": "uma",
+"start": 35.58,
+"end": 35.72,
+"p": 0.995
+},
+{
+"text": "estrela",
+"start": 35.72,
+"end": 36.06,
+"p": 0.995
+},
+{
+"text": "gigante",
+"start": 36.06,
+"end": 36.46,
+"p": 0.996
+},
+{
+"text": "disponível",
+"start": 36.46,
+"end": 36.98,
+"p": 0.999
+},
+{
+"text": "na",
+"start": 36.98,
+"end": 37.14,
+"p": 0.993
+},
+{
+"text": "cozinha.",
+"start": 37.14,
+"end": 37.54,
+"p": 0.997
+},
+{
+"text": "Agora,",
+"start": 37.9,
+"end": 38.28,
+"p": 0.981
+},
+{
+"text": "coloque",
+"start": 38.62,
+"end": 39.0,
+"p": 0.891
+},
+{
+"text": "sua",
+"start": 39.0,
+"end": 39.16,
+"p": 0.956
+},
+{
+"text": "estrela",
+"start": 39.16,
+"end": 39.54,
+"p": 0.999
+},
+{
+"text": "para",
+"start": 39.54,
+"end": 39.68,
+"p": 0.775
+},
+{
+"text": "cozinhar.",
+"start": 39.68,
+"end": 40.12,
+"p": 0.985
+},
+{
+"text": "Durante",
+"start": 40.46,
+"end": 40.72,
+"p": 0.997
+},
+{
+"text": "milhões",
+"start": 40.72,
+"end": 41.1,
+"p": 0.968
+},
+{
+"text": "de",
+"start": 41.1,
+"end": 41.46,
+"p": 0.999
+},
+{
+"text": "anos,",
+"start": 41.46,
+"end": 41.78,
+"p": 1.0
+},
+{
+"text": "ela",
+"start": 41.94,
+"end": 42.06,
+"p": 0.996
+},
+{
+"text": "vai",
+"start": 42.06,
+"end": 42.2,
+"p": 0.998
+},
+{
+"text": "transformar",
+"start": 42.2,
+"end": 42.72,
+"p": 0.997
+},
+{
+"text": "elementos",
+"start": 42.72,
+"end": 43.2,
+"p": 0.994
+},
+{
+"text": "mais",
+"start": 43.2,
+"end": 43.48,
+"p": 0.999
+},
+{
+"text": "leves",
+"start": 43.48,
+"end": 43.96,
+"p": 0.983
+},
+{
+"text": "em",
+"start": 43.96,
+"end": 44.24,
+"p": 0.974
+},
+{
+"text": "elementos",
+"start": 44.24,
+"end": 44.6,
+"p": 0.997
+},
+{
+"text": "mais",
+"start": 44.6,
+"end": 44.98,
+"p": 0.996
+},
+{
+"text": "pesados",
+"start": 44.98,
+"end": 45.6,
+"p": 0.997
+},
+{
+"text": "através",
+"start": 45.6,
+"end": 46.0,
+"p": 0.981
+},
+{
+"text": "da",
+"start": 46.0,
+"end": 46.3,
+"p": 0.989
+},
+{
+"text": "fusão",
+"start": 46.3,
+"end": 46.74,
+"p": 0.992
+},
+{
+"text": "nuclear.",
+"start": 46.74,
+"end": 47.14,
+"p": 0.968
+},
+{
+"text": "Mas",
+"start": 47.46,
+"end": 47.86,
+"p": 0.986
+},
+{
+"text": "existe",
+"start": 47.86,
+"end": 48.28,
+"p": 0.916
+},
+{
+"text": "um",
+"start": 48.28,
+"end": 48.44,
+"p": 0.997
+},
+{
+"text": "problema.",
+"start": 48.44,
+"end": 48.82,
+"p": 0.999
+},
+{
+"text": "Quando",
+"start": 49.26,
+"end": 49.44,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 49.44,
+"end": 49.62,
+"p": 0.989
+},
+{
+"text": "núcleo",
+"start": 49.62,
+"end": 49.9,
+"p": 0.999
+},
+{
+"text": "começa",
+"start": 49.9,
+"end": 50.24,
+"p": 0.99
+},
+{
+"text": "a",
+"start": 50.24,
+"end": 50.46,
+"p": 0.985
+},
+{
+"text": "acumular",
+"start": 50.46,
+"end": 50.74,
+"p": 0.993
+},
+{
+"text": "ferro,",
+"start": 50.74,
+"end": 51.3,
+"p": 0.998
+},
+{
+"text": "a",
+"start": 51.5,
+"end": 51.54,
+"p": 0.996
+},
+{
+"text": "receita",
+"start": 51.54,
+"end": 51.9,
+"p": 0.999
+},
+{
+"text": "muda",
+"start": 51.9,
+"end": 52.24,
+"p": 0.998
+},
+{
+"text": "completamente.",
+"start": 52.24,
+"end": 53.0,
+"p": 0.998
+},
+{
+"text": "Diferentemente",
+"start": 53.0,
+"end": 54.2,
+"p": 0.76
+},
+{
+"text": "dos",
+"start": 54.2,
+"end": 54.42,
+"p": 0.991
+},
+{
+"text": "elementos",
+"start": 54.42,
+"end": 54.74,
+"p": 0.99
+},
+{
+"text": "anteriores,",
+"start": 54.74,
+"end": 55.46,
+"p": 0.999
+},
+{
+"text": "a",
+"start": 55.7,
+"end": 55.8,
+"p": 0.987
+},
+{
+"text": "fusão",
+"start": 55.8,
+"end": 56.1,
+"p": 0.989
+},
+{
+"text": "do",
+"start": 56.1,
+"end": 56.24,
+"p": 0.984
+},
+{
+"text": "ferro",
+"start": 56.24,
+"end": 56.62,
+"p": 0.995
+},
+{
+"text": "não",
+"start": 56.62,
+"end": 56.9,
+"p": 0.992
+},
+{
+"text": "libera",
+"start": 56.9,
+"end": 57.32,
+"p": 0.983
+},
+{
+"text": "energia",
+"start": 57.32,
+"end": 57.76,
+"p": 0.983
+},
+{
+"text": "para",
+"start": 57.76,
+"end": 58.0,
+"p": 0.968
+},
+{
+"text": "sustentar",
+"start": 58.0,
+"end": 58.44,
+"p": 0.976
+},
+{
+"text": "a",
+"start": 58.44,
+"end": 58.56,
+"p": 0.995
+},
+{
+"text": "estrela.",
+"start": 58.56,
+"end": 58.98,
+"p": 0.993
+},
+{
+"text": "O",
+"start": 59.18,
+"end": 59.3,
+"p": 0.977
+},
+{
+"text": "núcleo",
+"start": 59.3,
+"end": 59.68,
+"p": 0.995
+},
+{
+"text": "começa",
+"start": 59.68,
+"end": 59.92,
+"p": 0.983
+},
+{
+"text": "a",
+"start": 59.92,
+"end": 60.14,
+"p": 0.989
+},
+{
+"text": "perder",
+"start": 60.14,
+"end": 60.42,
+"p": 0.997
+},
+{
+"text": "sua",
+"start": 60.42,
+"end": 60.74,
+"p": 0.982
+},
+{
+"text": "capacidade",
+"start": 60.74,
+"end": 61.34,
+"p": 0.997
+},
+{
+"text": "de",
+"start": 61.34,
+"end": 61.54,
+"p": 0.995
+},
+{
+"text": "resistir",
+"start": 61.54,
+"end": 62.1,
+"p": 0.996
+},
+{
+"text": "à",
+"start": 62.1,
+"end": 62.26,
+"p": 0.651
+},
+{
+"text": "própria",
+"start": 62.26,
+"end": 62.56,
+"p": 0.968
+},
+{
+"text": "gravidade.",
+"start": 62.56,
+"end": 63.24,
+"p": 0.974
+},
+{
+"text": "Agora",
+"start": 63.58,
+"end": 63.92,
+"p": 0.807
+},
+{
+"text": "vem",
+"start": 63.92,
+"end": 64.14,
+"p": 0.962
+},
+{
+"text": "a",
+"start": 64.14,
+"end": 64.26,
+"p": 0.997
+},
+{
+"text": "parte",
+"start": 64.26,
+"end": 64.5,
+"p": 0.999
+},
+{
+"text": "mais",
+"start": 64.5,
+"end": 64.88,
+"p": 0.983
+},
+{
+"text": "importante!",
+"start": 64.88,
+"end": 65.4,
+"p": 0.997
+},
+{
+"text": "Deixe",
+"start": 65.94,
+"end": 66.28,
+"p": 0.808
+},
+{
+"text": "a",
+"start": 66.28,
+"end": 66.42,
+"p": 0.989
+},
+{
+"text": "gravidade",
+"start": 66.42,
+"end": 66.88,
+"p": 0.988
+},
+{
+"text": "agir!",
+"start": 66.88,
+"end": 67.3,
+"p": 0.999
+},
+{
+"text": "Em",
+"start": 67.7,
+"end": 67.82,
+"p": 0.98
+},
+{
+"text": "uma",
+"start": 67.82,
+"end": 67.98,
+"p": 0.991
+},
+{
+"text": "fração",
+"start": 67.98,
+"end": 68.46,
+"p": 0.993
+},
+{
+"text": "de",
+"start": 68.46,
+"end": 68.6,
+"p": 0.997
+},
+{
+"text": "segundo,",
+"start": 68.6,
+"end": 68.98,
+"p": 0.996
+},
+{
+"text": "o",
+"start": 69.3,
+"end": 69.4,
+"p": 0.996
+},
+{
+"text": "núcleo",
+"start": 69.4,
+"end": 69.76,
+"p": 0.999
+},
+{
+"text": "da",
+"start": 69.76,
+"end": 69.82,
+"p": 0.993
+},
+{
+"text": "estrela",
+"start": 69.82,
+"end": 70.2,
+"p": 0.997
+},
+{
+"text": "começa",
+"start": 70.2,
+"end": 70.48,
+"p": 0.996
+},
+{
+"text": "a",
+"start": 70.48,
+"end": 70.66,
+"p": 0.997
+},
+{
+"text": "desabar",
+"start": 70.66,
+"end": 71.14,
+"p": 0.952
+},
+{
+"text": "sobre",
+"start": 71.14,
+"end": 71.36,
+"p": 0.978
+},
+{
+"text": "si",
+"start": 71.36,
+"end": 71.62,
+"p": 0.981
+},
+{
+"text": "mesmo.",
+"start": 71.62,
+"end": 72.0,
+"p": 0.957
+},
+{
+"text": "A",
+"start": 72.24,
+"end": 72.32,
+"p": 0.994
+},
+{
+"text": "pressão",
+"start": 72.32,
+"end": 72.66,
+"p": 0.998
+},
+{
+"text": "fica",
+"start": 72.66,
+"end": 72.86,
+"p": 0.999
+},
+{
+"text": "tão",
+"start": 72.86,
+"end": 73.18,
+"p": 0.994
+},
+{
+"text": "absurda",
+"start": 73.18,
+"end": 73.8,
+"p": 0.989
+},
+{
+"text": "que",
+"start": 73.8,
+"end": 73.98,
+"p": 0.932
+},
+{
+"text": "prótons",
+"start": 73.98,
+"end": 74.44,
+"p": 0.992
+},
+{
+"text": "e",
+"start": 74.44,
+"end": 74.6,
+"p": 0.998
+},
+{
+"text": "elétrons",
+"start": 74.6,
+"end": 75.0,
+"p": 0.978
+},
+{
+"text": "são",
+"start": 75.0,
+"end": 75.2,
+"p": 0.989
+},
+{
+"text": "comprimidos,",
+"start": 75.2,
+"end": 75.92,
+"p": 0.943
+},
+{
+"text": "formando",
+"start": 76.14,
+"end": 76.52,
+"p": 0.998
+},
+{
+"text": "nêutrons.",
+"start": 76.52,
+"end": 77.1,
+"p": 0.922
+},
+{
+"text": "Enquanto",
+"start": 77.5,
+"end": 77.76,
+"p": 0.992
+},
+{
+"text": "isso,",
+"start": 77.76,
+"end": 78.14,
+"p": 0.995
+},
+{
+"text": "as",
+"start": 78.36,
+"end": 78.48,
+"p": 0.994
+},
+{
+"text": "camadas",
+"start": 78.48,
+"end": 78.8,
+"p": 0.992
+},
+{
+"text": "externas",
+"start": 78.8,
+"end": 79.36,
+"p": 0.993
+},
+{
+"text": "podem",
+"start": 79.36,
+"end": 79.6,
+"p": 0.996
+},
+{
+"text": "ser",
+"start": 79.6,
+"end": 79.82,
+"p": 0.997
+},
+{
+"text": "lançadas",
+"start": 79.82,
+"end": 80.28,
+"p": 0.998
+},
+{
+"text": "violentamente",
+"start": 80.28,
+"end": 81.16,
+"p": 0.991
+},
+{
+"text": "para",
+"start": 81.16,
+"end": 81.4,
+"p": 0.995
+},
+{
+"text": "o",
+"start": 81.4,
+"end": 81.48,
+"p": 0.989
+},
+{
+"text": "espaço",
+"start": 81.48,
+"end": 81.86,
+"p": 0.997
+},
+{
+"text": "em",
+"start": 81.86,
+"end": 82.1,
+"p": 0.621
+},
+{
+"text": "uma",
+"start": 82.1,
+"end": 82.24,
+"p": 0.988
+},
+{
+"text": "explosão",
+"start": 82.24,
+"end": 82.68,
+"p": 0.997
+},
+{
+"text": "chamada",
+"start": 82.68,
+"end": 83.16,
+"p": 0.993
+},
+{
+"text": "Supernova.",
+"start": 83.16,
+"end": 84.02,
+"p": 0.65
+},
+{
+"text": "Pronto!",
+"start": 84.44,
+"end": 84.8,
+"p": 0.989
+},
+{
+"text": "Sua",
+"start": 85.14,
+"end": 85.28,
+"p": 0.983
+},
+{
+"text": "receita",
+"start": 85.28,
+"end": 85.6,
+"p": 0.997
+},
+{
+"text": "está",
+"start": 85.6,
+"end": 85.8,
+"p": 0.988
+},
+{
+"text": "quase",
+"start": 85.8,
+"end": 86.2,
+"p": 0.998
+},
+{
+"text": "terminando.",
+"start": 86.2,
+"end": 86.76,
+"p": 0.994
+},
+{
+"text": "Agora,",
+"start": 87.02,
+"end": 87.34,
+"p": 0.991
+},
+{
+"text": "deixe",
+"start": 87.66,
+"end": 87.9,
+"p": 0.938
+},
+{
+"text": "o",
+"start": 87.9,
+"end": 88.0,
+"p": 0.988
+},
+{
+"text": "núcleo",
+"start": 88.0,
+"end": 88.26,
+"p": 0.998
+},
+{
+"text": "restante",
+"start": 88.26,
+"end": 88.66,
+"p": 0.996
+},
+{
+"text": "se",
+"start": 88.66,
+"end": 88.84,
+"p": 0.957
+},
+{
+"text": "estabilizar.",
+"start": 88.84,
+"end": 89.36,
+"p": 0.986
+},
+{
+"text": "O",
+"start": 89.74,
+"end": 89.82,
+"p": 0.991
+},
+{
+"text": "resultado",
+"start": 89.82,
+"end": 90.26,
+"p": 0.999
+},
+{
+"text": "é",
+"start": 90.26,
+"end": 90.62,
+"p": 0.989
+},
+{
+"text": "uma",
+"start": 90.62,
+"end": 90.72,
+"p": 0.998
+},
+{
+"text": "estrela",
+"start": 90.72,
+"end": 91.24,
+"p": 0.989
+},
+{
+"text": "de",
+"start": 91.24,
+"end": 91.38,
+"p": 0.998
+},
+{
+"text": "nêutrons.",
+"start": 91.38,
+"end": 91.88,
+"p": 0.828
+},
+{
+"text": "Um",
+"start": 92.34,
+"end": 92.5,
+"p": 0.986
+},
+{
+"text": "objeto",
+"start": 92.5,
+"end": 92.8,
+"p": 0.997
+},
+{
+"text": "tão",
+"start": 92.8,
+"end": 93.2,
+"p": 0.998
+},
+{
+"text": "compacto",
+"start": 93.2,
+"end": 93.94,
+"p": 0.991
+},
+{
+"text": "que",
+"start": 93.94,
+"end": 94.06,
+"p": 0.836
+},
+{
+"text": "uma",
+"start": 94.06,
+"end": 94.18,
+"p": 0.993
+},
+{
+"text": "quantidade",
+"start": 94.18,
+"end": 94.52,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 94.52,
+"end": 94.8,
+"p": 0.997
+},
+{
+"text": "matéria",
+"start": 94.8,
+"end": 95.22,
+"p": 0.986
+},
+{
+"text": "equivalente",
+"start": 95.22,
+"end": 95.64,
+"p": 0.975
+},
+{
+"text": "a",
+"start": 95.64,
+"end": 95.76,
+"p": 0.955
+},
+{
+"text": "um",
+"start": 95.76,
+"end": 95.88,
+"p": 0.765
+},
+{
+"text": "cubo",
+"start": 95.88,
+"end": 96.24,
+"p": 0.985
+},
+{
+"text": "de",
+"start": 96.24,
+"end": 96.34,
+"p": 0.998
+},
+{
+"text": "açúcar",
+"start": 96.34,
+"end": 96.8,
+"p": 0.997
+},
+{
+"text": "poderia",
+"start": 96.8,
+"end": 97.2,
+"p": 0.91
+},
+{
+"text": "pesar",
+"start": 97.2,
+"end": 97.5,
+"p": 0.942
+},
+{
+"text": "aproximadamente",
+"start": 97.5,
+"end": 98.32,
+"p": 0.978
+},
+{
+"text": "1",
+"start": 98.32,
+"end": 98.88,
+"p": 0.665
+},
+{
+"text": "bilhão",
+"start": 98.88,
+"end": 99.5,
+"p": 0.989
+},
+{
+"text": "de",
+"start": 99.5,
+"end": 99.66,
+"p": 0.997
+},
+{
+"text": "toneladas.",
+"start": 99.66,
+"end": 100.22,
+"p": 0.99
+},
+{
+"text": "E",
+"start": 100.74,
+"end": 100.86,
+"p": 0.975
+},
+{
+"text": "sabe",
+"start": 100.86,
+"end": 101.04,
+"p": 0.907
+},
+{
+"text": "qual",
+"start": 101.04,
+"end": 101.32,
+"p": 0.988
+},
+{
+"text": "é",
+"start": 101.32,
+"end": 101.48,
+"p": 0.964
+},
+{
+"text": "o",
+"start": 101.48,
+"end": 101.54,
+"p": 0.998
+},
+{
+"text": "tamanho",
+"start": 101.54,
+"end": 101.8,
+"p": 0.999
+},
+{
+"text": "dessa",
+"start": 101.8,
+"end": 102.08,
+"p": 0.949
+},
+{
+"text": "maravilha?",
+"start": 102.08,
+"end": 102.6,
+"p": 0.997
+},
+{
+"text": "Ela",
+"start": 102.88,
+"end": 103.0,
+"p": 0.989
+},
+{
+"text": "pode",
+"start": 103.0,
+"end": 103.2,
+"p": 0.999
+},
+{
+"text": "ter",
+"start": 103.2,
+"end": 103.42,
+"p": 0.996
+},
+{
+"text": "apenas",
+"start": 103.42,
+"end": 103.7,
+"p": 0.856
+},
+{
+"text": "cerca",
+"start": 103.7,
+"end": 104.08,
+"p": 0.995
+},
+{
+"text": "de",
+"start": 104.08,
+"end": 104.28,
+"p": 0.998
+},
+{
+"text": "20",
+"start": 104.28,
+"end": 104.62,
+"p": 0.985
+},
+{
+"text": "quilômetros",
+"start": 104.62,
+"end": 105.2,
+"p": 0.905
+},
+{
+"text": "de",
+"start": 105.2,
+"end": 105.36,
+"p": 0.997
+},
+{
+"text": "diâmetro,",
+"start": 105.36,
+"end": 105.86,
+"p": 0.992
+},
+{
+"text": "apesar",
+"start": 106.02,
+"end": 106.4,
+"p": 0.975
+},
+{
+"text": "de",
+"start": 106.4,
+"end": 106.54,
+"p": 0.999
+},
+{
+"text": "concentrar",
+"start": 106.54,
+"end": 107.04,
+"p": 0.992
+},
+{
+"text": "mais",
+"start": 107.04,
+"end": 107.5,
+"p": 0.996
+},
+{
+"text": "massa",
+"start": 107.5,
+"end": 107.84,
+"p": 0.99
+},
+{
+"text": "que",
+"start": 107.84,
+"end": 108.02,
+"p": 0.963
+},
+{
+"text": "o",
+"start": 108.02,
+"end": 108.16,
+"p": 0.999
+},
+{
+"text": "próprio",
+"start": 108.16,
+"end": 108.46,
+"p": 0.997
+},
+{
+"text": "Sol.",
+"start": 108.46,
+"end": 108.84,
+"p": 0.609
+},
+{
+"text": "E",
+"start": 108.84,
+"end": 109.38,
+"p": 0.363
+},
+{
+"text": "está",
+"start": 109.38,
+"end": 109.58,
+"p": 0.931
+},
+{
+"text": "pronta!",
+"start": 109.58,
+"end": 110.02,
+"p": 0.948
+},
+{
+"text": "Uma",
+"start": 110.32,
+"end": 110.44,
+"p": 0.975
+},
+{
+"text": "estrela",
+"start": 110.44,
+"end": 110.94,
+"p": 0.987
+},
+{
+"text": "de",
+"start": 110.94,
+"end": 111.06,
+"p": 0.998
+},
+{
+"text": "nêutrons,",
+"start": 111.06,
+"end": 111.58,
+"p": 0.795
+},
+{
+"text": "pequena",
+"start": 111.86,
+"end": 112.26,
+"p": 0.973
+},
+{
+"text": "no",
+"start": 112.26,
+"end": 112.38,
+"p": 0.988
+},
+{
+"text": "tamanho,",
+"start": 112.38,
+"end": 112.76,
+"p": 0.993
+},
+{
+"text": "absurda",
+"start": 113.08,
+"end": 113.76,
+"p": 0.99
+},
+{
+"text": "na",
+"start": 113.76,
+"end": 113.86,
+"p": 0.985
+},
+{
+"text": "densidade",
+"start": 113.86,
+"end": 114.46,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 114.46,
+"end": 114.74,
+"p": 0.928
+},
+{
+"text": "com",
+"start": 114.74,
+"end": 114.88,
+"p": 0.997
+},
+{
+"text": "uma",
+"start": 114.88,
+"end": 115.0,
+"p": 0.993
+},
+{
+"text": "gravidade",
+"start": 115.0,
+"end": 115.58,
+"p": 0.985
+},
+{
+"text": "extraordinária.",
+"start": 115.58,
+"end": 116.7,
+"p": 0.985
+},
+{
+"text": "Algumas",
+"start": 116.94,
+"end": 117.48,
+"p": 0.984
+},
+{
+"text": "ainda",
+"start": 117.48,
+"end": 117.62,
+"p": 0.954
+},
+{
+"text": "giram",
+"start": 117.62,
+"end": 118.02,
+"p": 0.99
+},
+{
+"text": "centenas",
+"start": 118.02,
+"end": 118.6,
+"p": 0.987
+},
+{
+"text": "de",
+"start": 118.6,
+"end": 118.78,
+"p": 0.992
+},
+{
+"text": "vezes",
+"start": 118.78,
+"end": 119.02,
+"p": 0.997
+},
+{
+"text": "por",
+"start": 119.02,
+"end": 119.28,
+"p": 0.996
+},
+{
+"text": "segundo",
+"start": 119.28,
+"end": 119.72,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 119.72,
+"end": 119.98,
+"p": 0.899
+},
+{
+"text": "emitem",
+"start": 119.98,
+"end": 120.3,
+"p": 0.96
+},
+{
+"text": "feixes",
+"start": 120.3,
+"end": 120.72,
+"p": 0.861
+},
+{
+"text": "de",
+"start": 120.72,
+"end": 120.84,
+"p": 0.998
+},
+{
+"text": "radiação,",
+"start": 120.84,
+"end": 121.46,
+"p": 0.991
+},
+{
+"text": "sendo",
+"start": 121.62,
+"end": 121.8,
+"p": 0.999
+},
+{
+"text": "conhecidas",
+"start": 121.8,
+"end": 122.34,
+"p": 0.99
+},
+{
+"text": "como",
+"start": 122.34,
+"end": 122.6,
+"p": 0.997
+},
+{
+"text": "pulsares.",
+"start": 122.6,
+"end": 123.3,
+"p": 0.946
+},
+{
+"text": "Agora",
+"start": 123.74,
+"end": 124.06,
+"p": 0.988
+},
+{
+"text": "você",
+"start": 124.06,
+"end": 124.32,
+"p": 0.905
+},
+{
+"text": "já",
+"start": 124.32,
+"end": 124.52,
+"p": 0.993
+},
+{
+"text": "sabe",
+"start": 124.52,
+"end": 124.82,
+"p": 0.999
+},
+{
+"text": "como",
+"start": 124.82,
+"end": 125.0,
+"p": 0.997
+},
+{
+"text": "preparar",
+"start": 125.0,
+"end": 125.52,
+"p": 0.987
+},
+{
+"text": "uma",
+"start": 125.52,
+"end": 125.64,
+"p": 0.993
+},
+{
+"text": "das",
+"start": 125.64,
+"end": 125.76,
+"p": 0.997
+},
+{
+"text": "coisas",
+"start": 125.76,
+"end": 126.08,
+"p": 0.987
+},
+{
+"text": "mais",
+"start": 126.08,
+"end": 126.52,
+"p": 0.998
+},
+{
+"text": "extremas",
+"start": 126.52,
+"end": 127.2,
+"p": 0.979
+},
+{
+"text": "do",
+"start": 127.2,
+"end": 127.32,
+"p": 0.995
+},
+{
+"text": "universo.",
+"start": 127.32,
+"end": 127.68,
+"p": 0.924
+},
+{
+"text": "Bom",
+"start": 128.18,
+"end": 128.34,
+"p": 0.973
+},
+{
+"text": "apetite,",
+"start": 128.34,
+"end": 128.92,
+"p": 0.981
+},
+{
+"text": "se",
+"start": 129.26,
+"end": 129.46,
+"p": 0.987
+},
+{
+"text": "você",
+"start": 129.46,
+"end": 129.7,
+"p": 0.983
+},
+{
+"text": "conseguir",
+"start": 129.7,
+"end": 130.18,
+"p": 0.949
+},
+{
+"text": "encontrar",
+"start": 130.18,
+"end": 130.5,
+"p": 0.996
+},
+{
+"text": "um",
+"start": 130.5,
+"end": 130.68,
+"p": 0.998
+},
+{
+"text": "prato",
+"start": 130.68,
+"end": 130.92,
+"p": 0.987
+},
+{
+"text": "grande",
+"start": 130.92,
+"end": 131.24,
+"p": 0.99
+},
+{
+"text": "o",
+"start": 131.24,
+"end": 131.36,
+"p": 0.982
+},
+{
+"text": "suficiente.",
+"start": 131.36,
+"end": 131.76,
+"p": 0.986
+}
+]
+}

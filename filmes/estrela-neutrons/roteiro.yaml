@@ -1,0 +1,39 @@
+titulo: "COMO FAZER UMA ESTRELA DE NÊUTRONS"
+narracao: {servico: elevenlabs, modelo: eleven_v4, voz: "Lucas (mnIUFMjSQOGLbtmeyxBI)"}
+cenas:
+  # [INTRODUÇÃO]
+  - {id: intro, texto: "Hoje vamos ensinar uma receita um pouquinho diferente: como preparar uma estrela de nêutrons!"}
+  - {id: precisar, texto: "Você vai precisar de uma estrela gigante, muita gravidade... e uma explosão tão poderosa que pode ofuscar uma galáxia inteira."}
+  - {id: avental, texto: "Então, pegue seu avental e vamos começar!"}
+  # [INGREDIENTES]
+  - {id: ingred, texto: "Primeiro, separe os ingredientes:"}
+  - {id: ing1, texto: "Uma estrela com pelo menos 8 vezes a massa do nosso Sol."}
+  - {id: ing2, texto: "Alguns milhões de anos de cozimento nuclear."}
+  - {id: ing3, texto: "Uma quantidade absurda de gravidade."}
+  - {id: ing4, texto: "E, por último, uma pitada de ferro no núcleo."}
+  - {id: atencao, texto: "Atenção: não tente reproduzir essa receita em casa. Você provavelmente não tem uma estrela gigante disponível na cozinha."}
+  # [PASSO 1]
+  - {id: cozinhar, texto: "Agora, coloque sua estrela para cozinhar."}
+  - {id: fusao, texto: "Durante milhões de anos, ela vai transformar elementos mais leves em elementos mais pesados através da fusão nuclear."}
+  - {id: problema, texto: "Mas existe um problema: quando o núcleo começa a acumular ferro, a receita muda completamente."}
+  - {id: ferro, texto: "Diferentemente dos elementos anteriores, a fusão do ferro não libera energia para sustentar a estrela."}
+  - {id: perde, texto: "O núcleo começa a perder sua capacidade de resistir à própria gravidade."}
+  # [PASSO 2]
+  - {id: importante, texto: "Agora vem a parte mais importante!"}
+  - {id: gravidade, texto: "Deixe a gravidade agir."}
+  - {id: desaba, texto: "Em uma fração de segundo, o núcleo da estrela começa a desabar sobre si mesmo."}
+  - {id: neutrons, texto: "A pressão fica tão absurda que prótons e elétrons são comprimidos, formando nêutrons."}
+  - {id: supernova, texto: "Enquanto isso, as camadas externas podem ser lançadas violentamente para o espaço em uma explosão chamada supernova!"}
+  - {id: pronto, texto: "Pronto! Sua receita está quase terminando."}
+  # [PASSO 3]
+  - {id: estabiliza, texto: "Agora, deixe o núcleo restante se estabilizar."}
+  - {id: resultado, texto: "O resultado é uma estrela de nêutrons."}
+  - {id: acucar, texto: "Um objeto tão compacto que uma quantidade de matéria equivalente a um cubo de açúcar poderia pesar aproximadamente um bilhão de toneladas!"}
+  - {id: tamanho, texto: "E sabe qual é o tamanho dessa maravilha?"}
+  - {id: km, texto: "Ela pode ter apenas cerca de 20 quilômetros de diâmetro, apesar de concentrar mais massa que o próprio Sol!"}
+  # [RESULTADO]
+  - {id: pronta, texto: "E está pronta!"}
+  - {id: resumo, texto: "Uma estrela de nêutrons: pequena no tamanho, absurda na densidade e com uma gravidade extraordinária."}
+  - {id: pulsar, texto: "Algumas ainda giram centenas de vezes por segundo e emitem feixes de radiação, sendo conhecidas como pulsares."}
+  - {id: saber, texto: "Agora você já sabe como preparar uma das coisas mais extremas do Universo!"}
+  - {id: apetite, texto: "Bom apetite... se você conseguir encontrar um prato grande o suficiente!"}
