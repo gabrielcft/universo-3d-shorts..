@@ -164,7 +164,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       return (
         <>
           <Cam pos={add(orbit(13 - L * 0.25, 0.25, az), shake(t, 0.02))} target={[0, 0.2, 0]} fov={48} />
-          <Sky t={t} sky={0.18} />
+          <Particles data={stars} t={t} opacity={0.6} twinkle={0.3} />
           {PAIRS.map((pp, i) => {
             const raw = m * 1.5 - pp.d * 6;
             const k = clamp01(raw);
