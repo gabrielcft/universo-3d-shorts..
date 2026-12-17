@@ -1,0 +1,37 @@
+titulo: "E SE UMA ESTRELA DE NÊUTRONS ENTRASSE NO SISTEMA SOLAR?"
+narracao: {servico: elevenlabs, modelo: eleven_v4, voz: "Leonardo - Deep & Resonant (4XmhZ74tBbUVCXIYNMMo)"}
+cenas:
+  - {id: titulo, texto: "E se uma estrela de nêutrons entrasse no Sistema Solar?"}
+  # [0:00] ALGO ESTÁ SE APROXIMANDO
+  - {id: manha, texto: "Imagine acordar em uma manhã comum, tomar seu café e descobrir que uma estrela está se aproximando do nosso Sistema Solar."}
+  - {id: comum, texto: "Mas não estamos falando de uma estrela comum."}
+  - {id: ns, texto: "É uma estrela de nêutrons, um objeto com mais massa que o Sol, comprimida em uma esfera de aproximadamente 20 quilômetros."}
+  - {id: pior, texto: "E o pior: ela está vindo em nossa direção."}
+  # [0:25] OS CIENTISTAS DESCOBREM
+  - {id: telescopios, texto: "Tudo começa quando telescópios detectam um objeto desconhecido atravessando as regiões mais distantes do Sistema Solar."}
+  - {id: ninguem, texto: "Inicialmente, ninguém sabe exatamente o que é."}
+  - {id: conclusao, texto: "Mas, depois de analisar sua massa e trajetória, os cientistas chegam a uma conclusão assustadora: uma estrela de nêutrons está se aproximando."}
+  - {id: noticia, texto: "A notícia se espalha pelo mundo."}
+  - {id: governos, texto: "Governos convocam reuniões de emergência, enquanto astrônomos tentam calcular onde esse objeto vai passar."}
+  # [0:55] O MUNDO COMEÇA A PERCEBER
+  - {id: redes, texto: "Nas redes sociais, vídeos e notícias sobre o fenômeno começam a dominar a internet."}
+  - {id: mentira, texto: "Algumas pessoas acreditam que é uma mentira. Outras começam a estocar alimentos e procurar abrigos."}
+  - {id: perturba, texto: "Enquanto isso, os cientistas percebem que a gravidade da estrela já está perturbando alguns objetos distantes do Sistema Solar."}
+  - {id: influencia, texto: "Com o passar do tempo, sua influência começa a se tornar cada vez mais preocupante."}
+  # [1:25] A APROXIMAÇÃO
+  - {id: serios, texto: "Agora, os efeitos começam a ficar mais sérios."}
+  - {id: orbitas, texto: "Dependendo de sua trajetória, as órbitas de alguns planetas podem sofrer alterações."}
+  - {id: tempo, texto: "Os cientistas acompanham tudo em tempo real, enquanto governos tentam tranquilizar a população."}
+  - {id: ceu, texto: "Na Terra, as pessoas começam a olhar para o céu esperando encontrar o objeto."}
+  - {id: problema, texto: "Mas existe um problema: uma estrela de nêutrons pode ser extremamente pequena e difícil de observar a olho nu."}
+  # [1:55] O MOMENTO MAIS PERIGOSO
+  - {id: mare, texto: "Se ela passar suficientemente perto da Terra, as forças gravitacionais de maré podem provocar deformações no planeta, terremotos extremos e alterações nos oceanos."}
+  - {id: radiacao, texto: "Dependendo da distância, a radiação emitida também poderia ameaçar a vida."}
+  - {id: tv, texto: "As transmissões de notícias mostram cientistas explicando que ninguém sabe exatamente o que acontecerá com o planeta."}
+  - {id: calculos, texto: "Milhões de pessoas acompanham os últimos cálculos, esperando uma resposta."}
+  # [2:25] FINAL
+  - {id: pior2, texto: "Mas existe uma possibilidade ainda pior."}
+  - {id: destruir, texto: "Se a passagem for extremamente próxima, a gravidade da estrela poderá alterar drasticamente a órbita da Terra ou até destruir nosso planeta."}
+  - {id: absurda, texto: "E tudo isso por causa de um objeto que, apesar de ter apenas alguns quilômetros de diâmetro, possui uma massa absurda."}
+  - {id: ameaca, texto: "No Universo, uma ameaça não precisa ser gigantesca para mudar o destino de toda a humanidade."}
+  - {id: final, texto: "E talvez o mais assustador seja imaginar que, enquanto você assiste a este vídeo, existem objetos viajando pelo espaço que ainda nem descobrimos."}
