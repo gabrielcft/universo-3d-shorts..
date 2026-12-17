@@ -59,10 +59,13 @@ def main():
         frase = texto[fid]
         alvo = [norm(w) for w in frase.split()]
         k = ordem.index(fid)
-        a = L[ordem[k - 1]]["end"] if k > 0 else 0.0
-        b = L[ordem[k + 1]]["start"] if k + 1 < len(ordem) else len(audio) / sr
+        # margens: o Whisper marca o fim da palavra um pouco antes do fim real do som,
+        # então o corte fica um pouco depois da frase anterior e um pouco antes da seguinte
+        a = L[ordem[k - 1]]["end"] + 0.25 if k > 0 else 0.0
+        a = min(a, L[fid]["start"] - 0.05)
+        b = L[ordem[k + 1]]["start"] - 0.03 if k + 1 < len(ordem) else len(audio) / sr
         antes = max(0.15, L[fid]["start"] - a)
-        depois = max(0.2, b - L[fid]["end"])
+        depois = max(0.35, b - L[fid]["end"])
         print(f"[{fid}] {frase}\n  trecho atual {L[fid]['start']:.2f}-{L[fid]['end']:.2f}s", file=sys.stderr, flush=True)
         melhor, nota_max = None, -1
         for v in range(args.versoes):
@@ -81,9 +84,14 @@ def main():
             if nota > nota_max:
                 melhor, nota_max = y, nota
         idx = np.flatnonzero(np.abs(melhor) > 0.004)
-        melhor = melhor[max(0, idx[0] - int(0.04 * sr)):idx[-1] + int(0.15 * sr)]
+        melhor = melhor[max(0, idx[0] - int(0.04 * sr)):idx[-1] + int(0.3 * sr)].copy()
         ini, fim = int(a * sr), int(b * sr)
-        audio = np.concatenate([audio[:ini], np.zeros(int(antes * sr), np.float32), melhor, np.zeros(int(depois * sr), np.float32), audio[fim:]])
+        f = int(0.03 * sr)
+        ramp = np.linspace(0, 1, f, dtype=np.float32)
+        melhor[:f] *= ramp; melhor[-f:] *= ramp[::-1]
+        esq, dir_ = audio[:ini].copy(), audio[fim:].copy()
+        esq[-f:] *= ramp[::-1]; dir_[:f] *= ramp
+        audio = np.concatenate([esq, np.zeros(int(antes * sr), np.float32), melhor, np.zeros(int(depois * sr), np.float32), dir_])
         print(f"  ok: nota {nota_max:.2f} encaixada", file=sys.stderr, flush=True)
     sf.write(args.wav, audio, sr)
     print("pronto:", args.wav, file=sys.stderr)
