@@ -1,0 +1,39 @@
+titulo: "E SE TODO O OXIGÊNIO DA TERRA DESAPARECESSE POR 5 SEGUNDOS?"
+narracao: {servico: voicestudio, modelo: "k2-fsa/OmniVoice", voz: "narrador do canal (anima-o-crist-/assets/vozes/narrador.wav)"}
+# texto = como aparece na legenda; fala = como a voz deve ler (quando diferente); secao = pausa maior antes
+cenas:
+  - {id: titulo, texto: "E se todo o oxigênio da Terra desaparecesse por 5 segundos?", fala: "E se todo o oxigênio da Terra desaparecesse por cinco segundos?"}
+  # [0:00] O COMEÇO DO CAOS
+  - {id: imagine, secao: true, texto: "Imagine que, de repente, todo o oxigênio gasoso da atmosfera desaparecesse por apenas cinco segundos."}
+  - {id: respirando, texto: "Você estaria respirando normalmente, até perceber que o ar simplesmente não contém mais oxigênio."}
+  - {id: suficientes, texto: "Mas será que cinco segundos seriam suficientes para destruir a humanidade?"}
+  # [0:20] O QUE ACONTECERIA COM AS PESSOAS?
+  - {id: ninguem, secao: true, texto: "A primeira coisa importante é que ninguém morreria instantaneamente por falta de oxigênio."}
+  - {id: reserva, texto: "Nosso corpo possui uma pequena reserva de oxigênio no sangue e nos tecidos."}
+  - {id: pressao, texto: "Mas a pressão atmosférica cairia drasticamente, já que o oxigênio representa aproximadamente 21% do ar.", fala: "Mas a pressão atmosférica cairia drasticamente, já que o oxigênio representa aproximadamente vinte e um por cento do ar."}
+  - {id: ouvidos, texto: "As pessoas poderiam sentir desconforto, especialmente nos ouvidos, enquanto animais também seriam afetados."}
+  - {id: comeco, texto: "E isso seria apenas o começo."}
+  # [0:50] OS INCÊNDIOS DESAPARECERIAM
+  - {id: chamas, secao: true, texto: "Agora imagine todas as chamas do planeta."}
+  - {id: fogoes, texto: "Fogões, velas, incêndios florestais e até explosões que dependem da combustão perderiam seu principal agente oxidante."}
+  - {id: fogo, texto: "Sem oxigênio disponível, o fogo não conseguiria continuar queimando."}
+  - {id: milhoes, texto: "Em apenas alguns instantes, milhões de chamas se apagariam."}
+  - {id: motores, texto: "E os motores de carros a gasolina e diesel também começariam a falhar, porque precisam de oxigênio para queimar combustível."}
+  # [1:20] E OS AVIÕES?
+  - {id: ceu, secao: true, texto: "Agora olhe para o céu."}
+  - {id: avioes, texto: "Milhares de aviões estariam voando naquele momento."}
+  - {id: potencia, texto: "Como seus motores precisam de oxigênio do ar, eles perderiam potência e deixariam de funcionar normalmente."}
+  - {id: cairiam, texto: "Mas isso não significa que todos cairiam instantaneamente."}
+  - {id: pilotos, texto: "Aviões ainda possuem velocidade e sustentação por alguns instantes, e os pilotos tentariam controlar a situação."}
+  # [1:50] O QUE ACONTECERIA COM OS OCEANOS?
+  - {id: oceanos, secao: true, texto: "Os oceanos também seriam afetados."}
+  - {id: peixes, texto: "Peixes e outros animais aquáticos dependem do oxigênio dissolvido na água para respirar."}
+  - {id: sofreriam, texto: "Se esse oxigênio também desaparecesse, os organismos aquáticos sofreriam imediatamente."}
+  - {id: processos, texto: "Além disso, a ausência temporária de oxigênio na atmosfera afetaria inúmeros processos químicos e biológicos."}
+  # [2:20] OS CINCO SEGUNDOS TERMINAM
+  - {id: retorna, secao: true, texto: "Então, depois de cinco segundos, o oxigênio finalmente retornaria."}
+  - {id: normal, texto: "As pessoas voltariam a respirar normalmente, os motores poderiam funcionar novamente e as chamas teriam condições de reacender."}
+  - {id: magica, texto: "Mas os problemas não desapareceriam magicamente."}
+  - {id: acidentes, texto: "Acidentes durante a interrupção, incêndios apagados e falhas em sistemas de transporte poderiam deixar consequências."}
+  - {id: detalhe, texto: "E aqui está o detalhe mais curioso: cinco segundos parecem pouco tempo, mas seriam suficientes para interromper inúmeros processos essenciais à vida moderna."}
+  - {id: final, texto: "Você conseguiria imaginar o mundo inteiro ficando sem oxigênio ao mesmo tempo?"}

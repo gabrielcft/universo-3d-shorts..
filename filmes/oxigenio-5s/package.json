@@ -1,0 +1,26 @@
+{
+  "name": "oxigenio-5s",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Film build/video.mp4 --muted --crf=18 --gl=angle"
+  },
+  "dependencies": {
+    "@fontsource/anton": "5.0.19",
+    "@fontsource/inter": "5.0.19",
+    "@fontsource/jetbrains-mono": "5.0.19",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@types/react": "19.2.7",
+    "@types/three": "0.186.0",
+    "postprocessing": "6.39.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.548",
+    "three": "0.186.1",
+    "typescript": "5.9.3"
+  }
+}

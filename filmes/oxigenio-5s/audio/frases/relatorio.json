@@ -1,0 +1,17 @@
+{
+ "titulo": {
+  "nota": 0.897,
+  "acerto": 1.0,
+  "ouvido": "E se todo o oxigênio da terra desaparecesse por cinco segundos?"
+ },
+ "imagine": {
+  "nota": 0.956,
+  "acerto": 1.0,
+  "ouvido": "Imagine que, de repente, todo o oxigênio gasoso da atmosfera desaparecesse por apenas cinco segundos."
+ },
+ "respirando": {
+  "nota": 0.964,
+  "acerto": 1.0,
+  "ouvido": "Você estaria respirando normalmente até perceber que o ar simplesmente não contém mais oxigênio."
+ }
+}
