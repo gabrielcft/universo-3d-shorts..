@@ -13,5 +13,50 @@
   "nota": 0.964,
   "acerto": 1.0,
   "ouvido": "Você estaria respirando normalmente até perceber que o ar simplesmente não contém mais oxigênio."
+ },
+ "suficientes": {
+  "nota": 0.94,
+  "acerto": 1.0,
+  "ouvido": "Mas será que cinco segundos seriam suficientes para destruir a humanidade?"
+ },
+ "ninguem": {
+  "nota": 0.994,
+  "acerto": 1.0,
+  "ouvido": "A primeira coisa importante é que ninguém morreria instantaneamente por falta de oxigênio."
+ },
+ "reserva": {
+  "nota": 0.898,
+  "acerto": 0.9230769230769231,
+  "ouvido": "Nosso corpo possui uma pequena reserva de oxigênio nos sangue e nos tecidos."
+ },
+ "pressao": {
+  "nota": 0.962,
+  "acerto": 1.0,
+  "ouvido": "Mas a pressão atmosférica cairia drasticamente, já que o oxigênio representa aproximadamente 21 % do ar."
+ },
+ "ouvidos": {
+  "nota": 0.971,
+  "acerto": 1.0,
+  "ouvido": "As pessoas poderiam sentir desconforto, especialmente nos ouvidos, enquanto animais também seriam afetados."
+ },
+ "comeco": {
+  "nota": 0.947,
+  "acerto": 1.0,
+  "ouvido": "E isso seria apenas o começo."
+ },
+ "chamas": {
+  "nota": 0.989,
+  "acerto": 1.0,
+  "ouvido": "Agora, imagine todas as chamas do planeta."
+ },
+ "fogoes": {
+  "nota": 0.965,
+  "acerto": 1.0,
+  "ouvido": "fogões, velas, incêndios florestais e até explosões que dependem da combustão perderiam seu principal agente oxidante."
+ },
+ "fogo": {
+  "nota": 0.992,
+  "acerto": 1.0,
+  "ouvido": "Sem oxigênio disponível, o fogo não conseguiria continuar queimando."
  }
 }
