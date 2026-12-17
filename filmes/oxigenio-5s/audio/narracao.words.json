@@ -1,0 +1,2110 @@
+{
+"words": [
+{
+"text": "E",
+"start": 0.0,
+"end": 0.32,
+"p": 0.524
+},
+{
+"text": "se",
+"start": 0.32,
+"end": 0.42,
+"p": 0.903
+},
+{
+"text": "todo",
+"start": 0.42,
+"end": 0.64,
+"p": 0.995
+},
+{
+"text": "o",
+"start": 0.64,
+"end": 0.8,
+"p": 0.941
+},
+{
+"text": "oxigênio",
+"start": 0.8,
+"end": 1.22,
+"p": 0.993
+},
+{
+"text": "da",
+"start": 1.22,
+"end": 1.38,
+"p": 0.997
+},
+{
+"text": "Terra",
+"start": 1.38,
+"end": 1.68,
+"p": 0.671
+},
+{
+"text": "desaparecesse",
+"start": 1.68,
+"end": 2.5,
+"p": 0.987
+},
+{
+"text": "por",
+"start": 2.5,
+"end": 2.68,
+"p": 1.0
+},
+{
+"text": "5",
+"start": 2.68,
+"end": 2.98,
+"p": 0.572
+},
+{
+"text": "segundos?",
+"start": 2.98,
+"end": 3.5,
+"p": 0.994
+},
+{
+"text": "Imagine",
+"start": 4.32,
+"end": 5.0,
+"p": 0.958
+},
+{
+"text": "que,",
+"start": 5.0,
+"end": 5.3,
+"p": 0.996
+},
+{
+"text": "de",
+"start": 5.36,
+"end": 5.44,
+"p": 0.999
+},
+{
+"text": "repente,",
+"start": 5.44,
+"end": 5.78,
+"p": 0.999
+},
+{
+"text": "todo",
+"start": 6.18,
+"end": 6.34,
+"p": 0.996
+},
+{
+"text": "o",
+"start": 6.34,
+"end": 6.52,
+"p": 0.944
+},
+{
+"text": "oxigênio",
+"start": 6.52,
+"end": 7.06,
+"p": 0.998
+},
+{
+"text": "gasoso",
+"start": 7.06,
+"end": 7.66,
+"p": 0.903
+},
+{
+"text": "da",
+"start": 7.66,
+"end": 7.94,
+"p": 0.99
+},
+{
+"text": "atmosfera",
+"start": 7.94,
+"end": 8.6,
+"p": 0.98
+},
+{
+"text": "desaparecesse",
+"start": 8.6,
+"end": 9.48,
+"p": 0.994
+},
+{
+"text": "por",
+"start": 9.48,
+"end": 9.62,
+"p": 0.999
+},
+{
+"text": "apenas",
+"start": 9.62,
+"end": 9.86,
+"p": 0.999
+},
+{
+"text": "5",
+"start": 9.86,
+"end": 10.2,
+"p": 0.994
+},
+{
+"text": "segundos.",
+"start": 10.2,
+"end": 10.68,
+"p": 0.998
+},
+{
+"text": "Você",
+"start": 11.22,
+"end": 11.56,
+"p": 0.991
+},
+{
+"text": "estaria",
+"start": 11.56,
+"end": 11.96,
+"p": 0.997
+},
+{
+"text": "respirando",
+"start": 11.96,
+"end": 12.56,
+"p": 0.997
+},
+{
+"text": "normalmente",
+"start": 12.56,
+"end": 13.14,
+"p": 0.98
+},
+{
+"text": "até",
+"start": 13.14,
+"end": 13.6,
+"p": 0.895
+},
+{
+"text": "perceber",
+"start": 13.6,
+"end": 14.06,
+"p": 0.994
+},
+{
+"text": "que",
+"start": 14.06,
+"end": 14.38,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 14.38,
+"end": 14.48,
+"p": 0.999
+},
+{
+"text": "ar",
+"start": 14.48,
+"end": 14.64,
+"p": 0.989
+},
+{
+"text": "simplesmente",
+"start": 14.64,
+"end": 15.24,
+"p": 0.963
+},
+{
+"text": "não",
+"start": 15.24,
+"end": 15.84,
+"p": 0.998
+},
+{
+"text": "contém",
+"start": 15.84,
+"end": 16.26,
+"p": 0.954
+},
+{
+"text": "mais",
+"start": 16.26,
+"end": 16.54,
+"p": 1.0
+},
+{
+"text": "oxigênio.",
+"start": 16.54,
+"end": 17.18,
+"p": 0.942
+},
+{
+"text": "Mas",
+"start": 17.64,
+"end": 17.98,
+"p": 0.993
+},
+{
+"text": "será",
+"start": 17.98,
+"end": 18.22,
+"p": 0.885
+},
+{
+"text": "que",
+"start": 18.22,
+"end": 18.46,
+"p": 0.999
+},
+{
+"text": "5",
+"start": 18.46,
+"end": 18.82,
+"p": 0.976
+},
+{
+"text": "segundos",
+"start": 18.82,
+"end": 19.3,
+"p": 0.997
+},
+{
+"text": "seriam",
+"start": 19.3,
+"end": 19.64,
+"p": 0.998
+},
+{
+"text": "suficientes",
+"start": 19.64,
+"end": 20.26,
+"p": 0.975
+},
+{
+"text": "para",
+"start": 20.26,
+"end": 20.54,
+"p": 0.996
+},
+{
+"text": "destruir",
+"start": 20.54,
+"end": 21.0,
+"p": 0.993
+},
+{
+"text": "a",
+"start": 21.0,
+"end": 21.08,
+"p": 0.994
+},
+{
+"text": "humanidade?",
+"start": 21.08,
+"end": 21.64,
+"p": 0.992
+},
+{
+"text": "A",
+"start": 22.62,
+"end": 22.8,
+"p": 0.995
+},
+{
+"text": "primeira",
+"start": 22.8,
+"end": 23.08,
+"p": 0.999
+},
+{
+"text": "coisa",
+"start": 23.08,
+"end": 23.4,
+"p": 0.999
+},
+{
+"text": "importante",
+"start": 23.4,
+"end": 23.94,
+"p": 0.997
+},
+{
+"text": "é",
+"start": 23.94,
+"end": 24.42,
+"p": 0.988
+},
+{
+"text": "que",
+"start": 24.42,
+"end": 24.56,
+"p": 1.0
+},
+{
+"text": "ninguém",
+"start": 24.56,
+"end": 24.94,
+"p": 0.961
+},
+{
+"text": "morreria",
+"start": 24.94,
+"end": 25.7,
+"p": 0.97
+},
+{
+"text": "instantaneamente",
+"start": 25.7,
+"end": 26.7,
+"p": 0.985
+},
+{
+"text": "por",
+"start": 26.7,
+"end": 26.96,
+"p": 0.997
+},
+{
+"text": "falta",
+"start": 26.96,
+"end": 27.32,
+"p": 1.0
+},
+{
+"text": "de",
+"start": 27.32,
+"end": 27.54,
+"p": 0.999
+},
+{
+"text": "oxigênio.",
+"start": 27.54,
+"end": 28.18,
+"p": 0.997
+},
+{
+"text": "Nosso",
+"start": 28.18,
+"end": 29.1,
+"p": 0.554
+},
+{
+"text": "corpo",
+"start": 29.1,
+"end": 29.38,
+"p": 0.995
+},
+{
+"text": "possui",
+"start": 29.38,
+"end": 29.8,
+"p": 0.993
+},
+{
+"text": "uma",
+"start": 29.8,
+"end": 29.94,
+"p": 0.992
+},
+{
+"text": "pequena",
+"start": 29.94,
+"end": 30.34,
+"p": 0.999
+},
+{
+"text": "reserva",
+"start": 30.34,
+"end": 30.92,
+"p": 0.998
+},
+{
+"text": "de",
+"start": 30.92,
+"end": 31.04,
+"p": 0.998
+},
+{
+"text": "oxigênio",
+"start": 31.04,
+"end": 31.62,
+"p": 0.994
+},
+{
+"text": "no",
+"start": 31.62,
+"end": 31.78,
+"p": 0.538
+},
+{
+"text": "sangue",
+"start": 31.78,
+"end": 32.22,
+"p": 0.996
+},
+{
+"text": "e",
+"start": 32.22,
+"end": 32.32,
+"p": 0.996
+},
+{
+"text": "nos",
+"start": 32.32,
+"end": 32.48,
+"p": 0.986
+},
+{
+"text": "tecidos.",
+"start": 32.48,
+"end": 32.9,
+"p": 0.993
+},
+{
+"text": "Mas",
+"start": 33.56,
+"end": 33.92,
+"p": 0.986
+},
+{
+"text": "a",
+"start": 33.92,
+"end": 34.08,
+"p": 0.978
+},
+{
+"text": "pressão",
+"start": 34.08,
+"end": 34.38,
+"p": 0.996
+},
+{
+"text": "atmosférica",
+"start": 34.38,
+"end": 35.08,
+"p": 0.992
+},
+{
+"text": "cairia",
+"start": 35.08,
+"end": 35.58,
+"p": 0.903
+},
+{
+"text": "drasticamente,",
+"start": 35.58,
+"end": 36.42,
+"p": 0.891
+},
+{
+"text": "já",
+"start": 36.72,
+"end": 36.96,
+"p": 0.995
+},
+{
+"text": "que",
+"start": 36.96,
+"end": 37.08,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 37.08,
+"end": 37.2,
+"p": 0.996
+},
+{
+"text": "oxigênio",
+"start": 37.2,
+"end": 37.76,
+"p": 0.999
+},
+{
+"text": "representa",
+"start": 37.76,
+"end": 38.28,
+"p": 0.998
+},
+{
+"text": "aproximadamente",
+"start": 38.28,
+"end": 39.04,
+"p": 0.99
+},
+{
+"text": "21",
+"start": 39.04,
+"end": 39.54,
+"p": 0.972
+},
+{
+"text": "%",
+"start": 39.54,
+"end": 40.1,
+"p": 0.988
+},
+{
+"text": "do",
+"start": 40.1,
+"end": 40.4,
+"p": 0.996
+},
+{
+"text": "ar.",
+"start": 40.4,
+"end": 40.6,
+"p": 0.992
+},
+{
+"text": "As",
+"start": 41.26,
+"end": 41.42,
+"p": 0.99
+},
+{
+"text": "pessoas",
+"start": 41.42,
+"end": 41.76,
+"p": 1.0
+},
+{
+"text": "poderiam",
+"start": 41.76,
+"end": 42.28,
+"p": 0.998
+},
+{
+"text": "sentir",
+"start": 42.28,
+"end": 42.6,
+"p": 0.99
+},
+{
+"text": "desconforto,",
+"start": 42.6,
+"end": 43.54,
+"p": 0.913
+},
+{
+"text": "especialmente",
+"start": 43.66,
+"end": 44.16,
+"p": 0.995
+},
+{
+"text": "nos",
+"start": 44.16,
+"end": 44.62,
+"p": 0.996
+},
+{
+"text": "ouvidos,",
+"start": 44.62,
+"end": 45.3,
+"p": 0.963
+},
+{
+"text": "enquanto",
+"start": 45.44,
+"end": 45.7,
+"p": 0.998
+},
+{
+"text": "animais",
+"start": 45.7,
+"end": 46.2,
+"p": 0.984
+},
+{
+"text": "também",
+"start": 46.2,
+"end": 46.5,
+"p": 0.994
+},
+{
+"text": "seriam",
+"start": 46.5,
+"end": 46.9,
+"p": 0.997
+},
+{
+"text": "afetados.",
+"start": 46.9,
+"end": 47.54,
+"p": 0.998
+},
+{
+"text": "E",
+"start": 48.3,
+"end": 48.5,
+"p": 0.949
+},
+{
+"text": "isso",
+"start": 48.5,
+"end": 48.74,
+"p": 0.996
+},
+{
+"text": "seria",
+"start": 48.74,
+"end": 49.1,
+"p": 0.988
+},
+{
+"text": "apenas",
+"start": 49.1,
+"end": 49.44,
+"p": 0.984
+},
+{
+"text": "o",
+"start": 49.44,
+"end": 49.64,
+"p": 0.994
+},
+{
+"text": "começo.",
+"start": 49.64,
+"end": 49.94,
+"p": 0.996
+},
+{
+"text": "Agora",
+"start": 50.92,
+"end": 51.28,
+"p": 0.991
+},
+{
+"text": "imagine",
+"start": 51.28,
+"end": 51.72,
+"p": 0.783
+},
+{
+"text": "todas",
+"start": 51.72,
+"end": 51.94,
+"p": 0.998
+},
+{
+"text": "as",
+"start": 51.94,
+"end": 52.26,
+"p": 0.999
+},
+{
+"text": "chamas",
+"start": 52.26,
+"end": 52.62,
+"p": 0.979
+},
+{
+"text": "do",
+"start": 52.62,
+"end": 52.74,
+"p": 0.994
+},
+{
+"text": "planeta.",
+"start": 52.74,
+"end": 53.0,
+"p": 0.995
+},
+{
+"text": "Fogões,",
+"start": 53.88,
+"end": 54.4,
+"p": 0.543
+},
+{
+"text": "velas,",
+"start": 54.7,
+"end": 55.18,
+"p": 0.987
+},
+{
+"text": "incêndios",
+"start": 55.42,
+"end": 55.86,
+"p": 0.993
+},
+{
+"text": "florestais",
+"start": 55.86,
+"end": 56.48,
+"p": 0.907
+},
+{
+"text": "e",
+"start": 56.48,
+"end": 56.8,
+"p": 0.925
+},
+{
+"text": "até",
+"start": 56.8,
+"end": 57.04,
+"p": 0.998
+},
+{
+"text": "explosões",
+"start": 57.04,
+"end": 57.58,
+"p": 0.98
+},
+{
+"text": "que",
+"start": 57.58,
+"end": 57.8,
+"p": 0.992
+},
+{
+"text": "dependem",
+"start": 57.8,
+"end": 58.3,
+"p": 0.993
+},
+{
+"text": "da",
+"start": 58.3,
+"end": 58.42,
+"p": 0.99
+},
+{
+"text": "combustão",
+"start": 58.42,
+"end": 58.88,
+"p": 0.998
+},
+{
+"text": "perderiam",
+"start": 58.88,
+"end": 59.4,
+"p": 0.967
+},
+{
+"text": "seu",
+"start": 59.4,
+"end": 59.56,
+"p": 0.963
+},
+{
+"text": "principal",
+"start": 59.56,
+"end": 60.06,
+"p": 0.997
+},
+{
+"text": "agente",
+"start": 60.06,
+"end": 60.5,
+"p": 0.986
+},
+{
+"text": "oxidante.",
+"start": 60.5,
+"end": 61.14,
+"p": 0.972
+},
+{
+"text": "Sem",
+"start": 61.66,
+"end": 62.0,
+"p": 0.992
+},
+{
+"text": "oxigênio",
+"start": 62.0,
+"end": 62.62,
+"p": 0.976
+},
+{
+"text": "disponível,",
+"start": 62.62,
+"end": 63.34,
+"p": 0.999
+},
+{
+"text": "o",
+"start": 63.58,
+"end": 63.6,
+"p": 0.998
+},
+{
+"text": "fogo",
+"start": 63.6,
+"end": 63.92,
+"p": 0.998
+},
+{
+"text": "não",
+"start": 63.92,
+"end": 64.04,
+"p": 0.999
+},
+{
+"text": "conseguiria",
+"start": 64.04,
+"end": 64.7,
+"p": 0.99
+},
+{
+"text": "continuar",
+"start": 64.7,
+"end": 65.1,
+"p": 0.998
+},
+{
+"text": "queimando.",
+"start": 65.1,
+"end": 65.7,
+"p": 0.992
+},
+{
+"text": "Em",
+"start": 66.34,
+"end": 66.52,
+"p": 0.997
+},
+{
+"text": "apenas",
+"start": 66.52,
+"end": 66.8,
+"p": 0.996
+},
+{
+"text": "alguns",
+"start": 66.8,
+"end": 67.18,
+"p": 0.999
+},
+{
+"text": "instantes,",
+"start": 67.18,
+"end": 67.82,
+"p": 0.986
+},
+{
+"text": "milhões",
+"start": 68.1,
+"end": 68.36,
+"p": 0.988
+},
+{
+"text": "de",
+"start": 68.36,
+"end": 68.58,
+"p": 0.999
+},
+{
+"text": "chamas",
+"start": 68.58,
+"end": 69.02,
+"p": 0.979
+},
+{
+"text": "se",
+"start": 69.02,
+"end": 69.2,
+"p": 0.998
+},
+{
+"text": "apagariam.",
+"start": 69.2,
+"end": 69.86,
+"p": 0.879
+},
+{
+"text": "E",
+"start": 70.34,
+"end": 70.56,
+"p": 0.951
+},
+{
+"text": "os",
+"start": 70.56,
+"end": 70.66,
+"p": 0.997
+},
+{
+"text": "motores",
+"start": 70.66,
+"end": 71.04,
+"p": 0.979
+},
+{
+"text": "de",
+"start": 71.04,
+"end": 71.22,
+"p": 0.997
+},
+{
+"text": "carros,",
+"start": 71.22,
+"end": 71.72,
+"p": 0.898
+},
+{
+"text": "a",
+"start": 71.84,
+"end": 71.9,
+"p": 0.955
+},
+{
+"text": "gasolina",
+"start": 71.9,
+"end": 72.34,
+"p": 0.996
+},
+{
+"text": "e",
+"start": 72.34,
+"end": 72.54,
+"p": 0.979
+},
+{
+"text": "diesel",
+"start": 72.54,
+"end": 72.86,
+"p": 0.858
+},
+{
+"text": "também",
+"start": 72.86,
+"end": 73.16,
+"p": 0.991
+},
+{
+"text": "começariam",
+"start": 73.16,
+"end": 73.92,
+"p": 0.715
+},
+{
+"text": "a",
+"start": 73.92,
+"end": 74.04,
+"p": 0.998
+},
+{
+"text": "falhar,",
+"start": 74.04,
+"end": 74.4,
+"p": 0.985
+},
+{
+"text": "porque",
+"start": 74.62,
+"end": 74.96,
+"p": 0.979
+},
+{
+"text": "precisam",
+"start": 74.96,
+"end": 75.56,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 75.56,
+"end": 75.72,
+"p": 0.998
+},
+{
+"text": "oxigênio",
+"start": 75.72,
+"end": 76.32,
+"p": 0.997
+},
+{
+"text": "para",
+"start": 76.32,
+"end": 76.56,
+"p": 0.991
+},
+{
+"text": "queimar",
+"start": 76.56,
+"end": 76.96,
+"p": 0.998
+},
+{
+"text": "combustível.",
+"start": 76.96,
+"end": 77.76,
+"p": 0.998
+},
+{
+"text": "Agora",
+"start": 78.6,
+"end": 79.04,
+"p": 0.368
+},
+{
+"text": "olhe",
+"start": 79.04,
+"end": 79.52,
+"p": 0.741
+},
+{
+"text": "para",
+"start": 79.52,
+"end": 79.72,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 79.72,
+"end": 79.84,
+"p": 0.997
+},
+{
+"text": "céu.",
+"start": 79.84,
+"end": 80.12,
+"p": 0.994
+},
+{
+"text": "Milhares",
+"start": 80.8,
+"end": 81.42,
+"p": 0.986
+},
+{
+"text": "de",
+"start": 81.42,
+"end": 81.56,
+"p": 0.999
+},
+{
+"text": "aviões",
+"start": 81.56,
+"end": 81.9,
+"p": 0.994
+},
+{
+"text": "estariam",
+"start": 81.9,
+"end": 82.4,
+"p": 0.995
+},
+{
+"text": "voando",
+"start": 82.4,
+"end": 82.76,
+"p": 0.998
+},
+{
+"text": "naquele",
+"start": 82.76,
+"end": 83.12,
+"p": 0.998
+},
+{
+"text": "momento.",
+"start": 83.12,
+"end": 83.52,
+"p": 0.999
+},
+{
+"text": "Como",
+"start": 84.2,
+"end": 84.46,
+"p": 0.997
+},
+{
+"text": "seus",
+"start": 84.46,
+"end": 84.68,
+"p": 0.853
+},
+{
+"text": "motores",
+"start": 84.68,
+"end": 85.14,
+"p": 0.989
+},
+{
+"text": "precisam",
+"start": 85.14,
+"end": 85.76,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 85.76,
+"end": 85.9,
+"p": 0.998
+},
+{
+"text": "oxigênio",
+"start": 85.9,
+"end": 86.54,
+"p": 0.987
+},
+{
+"text": "do",
+"start": 86.54,
+"end": 86.76,
+"p": 0.962
+},
+{
+"text": "ar,",
+"start": 86.76,
+"end": 86.96,
+"p": 0.997
+},
+{
+"text": "eles",
+"start": 87.28,
+"end": 87.4,
+"p": 0.994
+},
+{
+"text": "perderiam",
+"start": 87.4,
+"end": 88.02,
+"p": 0.994
+},
+{
+"text": "potência",
+"start": 88.02,
+"end": 88.6,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 88.6,
+"end": 88.72,
+"p": 0.995
+},
+{
+"text": "deixariam",
+"start": 88.72,
+"end": 89.18,
+"p": 0.853
+},
+{
+"text": "de",
+"start": 89.18,
+"end": 89.3,
+"p": 0.982
+},
+{
+"text": "funcionar",
+"start": 89.3,
+"end": 89.84,
+"p": 0.999
+},
+{
+"text": "normalmente.",
+"start": 89.84,
+"end": 90.32,
+"p": 0.988
+},
+{
+"text": "Mas",
+"start": 91.1,
+"end": 91.42,
+"p": 0.995
+},
+{
+"text": "isso",
+"start": 91.42,
+"end": 91.72,
+"p": 0.986
+},
+{
+"text": "não",
+"start": 91.72,
+"end": 91.92,
+"p": 0.998
+},
+{
+"text": "significa",
+"start": 91.92,
+"end": 92.4,
+"p": 0.999
+},
+{
+"text": "que",
+"start": 92.4,
+"end": 92.72,
+"p": 0.999
+},
+{
+"text": "todos",
+"start": 92.72,
+"end": 93.08,
+"p": 0.994
+},
+{
+"text": "caíram",
+"start": 93.08,
+"end": 93.72,
+"p": 0.778
+},
+{
+"text": "instantaneamente.",
+"start": 93.72,
+"end": 94.64,
+"p": 0.981
+},
+{
+"text": "Aviões",
+"start": 95.24,
+"end": 95.7,
+"p": 0.878
+},
+{
+"text": "ainda",
+"start": 95.7,
+"end": 95.9,
+"p": 0.999
+},
+{
+"text": "possuem",
+"start": 95.9,
+"end": 96.36,
+"p": 0.99
+},
+{
+"text": "velocidade",
+"start": 96.36,
+"end": 96.82,
+"p": 0.987
+},
+{
+"text": "e",
+"start": 96.82,
+"end": 97.32,
+"p": 0.999
+},
+{
+"text": "sustentação",
+"start": 97.32,
+"end": 98.06,
+"p": 0.98
+},
+{
+"text": "por",
+"start": 98.06,
+"end": 98.28,
+"p": 0.996
+},
+{
+"text": "alguns",
+"start": 98.28,
+"end": 98.58,
+"p": 1.0
+},
+{
+"text": "instantes",
+"start": 98.58,
+"end": 99.16,
+"p": 0.988
+},
+{
+"text": "e",
+"start": 99.16,
+"end": 99.62,
+"p": 0.489
+},
+{
+"text": "os",
+"start": 99.62,
+"end": 99.76,
+"p": 0.997
+},
+{
+"text": "pilotos",
+"start": 99.76,
+"end": 100.18,
+"p": 0.997
+},
+{
+"text": "tentariam",
+"start": 100.18,
+"end": 100.72,
+"p": 0.865
+},
+{
+"text": "controlar",
+"start": 100.72,
+"end": 101.16,
+"p": 0.989
+},
+{
+"text": "a",
+"start": 101.16,
+"end": 101.34,
+"p": 0.999
+},
+{
+"text": "situação.",
+"start": 101.34,
+"end": 101.76,
+"p": 0.999
+},
+{
+"text": "Os",
+"start": 102.76,
+"end": 102.96,
+"p": 0.997
+},
+{
+"text": "oceanos",
+"start": 102.96,
+"end": 103.46,
+"p": 0.9
+},
+{
+"text": "também",
+"start": 103.46,
+"end": 103.7,
+"p": 0.997
+},
+{
+"text": "seriam",
+"start": 103.7,
+"end": 104.1,
+"p": 0.998
+},
+{
+"text": "afetados.",
+"start": 104.1,
+"end": 104.62,
+"p": 0.998
+},
+{
+"text": "Peixes",
+"start": 105.2,
+"end": 105.72,
+"p": 0.701
+},
+{
+"text": "e",
+"start": 105.72,
+"end": 105.94,
+"p": 0.995
+},
+{
+"text": "outros",
+"start": 105.94,
+"end": 106.16,
+"p": 0.999
+},
+{
+"text": "animais",
+"start": 106.16,
+"end": 106.7,
+"p": 0.999
+},
+{
+"text": "aquáticos",
+"start": 106.7,
+"end": 107.28,
+"p": 0.993
+},
+{
+"text": "dependem",
+"start": 107.28,
+"end": 107.96,
+"p": 0.982
+},
+{
+"text": "do",
+"start": 107.96,
+"end": 108.12,
+"p": 0.995
+},
+{
+"text": "oxigênio",
+"start": 108.12,
+"end": 108.7,
+"p": 0.996
+},
+{
+"text": "dissolvido",
+"start": 108.7,
+"end": 109.38,
+"p": 0.984
+},
+{
+"text": "na",
+"start": 109.38,
+"end": 109.56,
+"p": 0.998
+},
+{
+"text": "água",
+"start": 109.56,
+"end": 109.86,
+"p": 0.997
+},
+{
+"text": "para",
+"start": 109.86,
+"end": 110.08,
+"p": 0.992
+},
+{
+"text": "respirar.",
+"start": 110.08,
+"end": 110.68,
+"p": 0.995
+},
+{
+"text": "Se",
+"start": 111.2,
+"end": 111.46,
+"p": 0.995
+},
+{
+"text": "esse",
+"start": 111.46,
+"end": 111.6,
+"p": 0.949
+},
+{
+"text": "oxigênio",
+"start": 111.6,
+"end": 112.22,
+"p": 0.999
+},
+{
+"text": "também",
+"start": 112.22,
+"end": 112.58,
+"p": 0.993
+},
+{
+"text": "desaparecesse,",
+"start": 112.58,
+"end": 113.6,
+"p": 0.99
+},
+{
+"text": "os",
+"start": 113.76,
+"end": 113.84,
+"p": 0.996
+},
+{
+"text": "organismos",
+"start": 113.84,
+"end": 114.38,
+"p": 0.994
+},
+{
+"text": "aquáticos",
+"start": 114.38,
+"end": 114.92,
+"p": 0.999
+},
+{
+"text": "sofreriam",
+"start": 114.92,
+"end": 115.56,
+"p": 0.989
+},
+{
+"text": "imediatamente.",
+"start": 115.56,
+"end": 116.68,
+"p": 0.998
+},
+{
+"text": "Além",
+"start": 117.22,
+"end": 117.5,
+"p": 0.996
+},
+{
+"text": "disso,",
+"start": 117.5,
+"end": 117.9,
+"p": 0.997
+},
+{
+"text": "a",
+"start": 118.14,
+"end": 118.18,
+"p": 0.994
+},
+{
+"text": "ausência",
+"start": 118.18,
+"end": 118.6,
+"p": 0.993
+},
+{
+"text": "temporária",
+"start": 118.6,
+"end": 119.16,
+"p": 0.997
+},
+{
+"text": "de",
+"start": 119.16,
+"end": 119.3,
+"p": 0.998
+},
+{
+"text": "oxigênio",
+"start": 119.3,
+"end": 119.84,
+"p": 0.998
+},
+{
+"text": "na",
+"start": 119.84,
+"end": 120.0,
+"p": 0.995
+},
+{
+"text": "atmosfera",
+"start": 120.0,
+"end": 120.6,
+"p": 0.994
+},
+{
+"text": "afetaria",
+"start": 120.6,
+"end": 121.22,
+"p": 0.997
+},
+{
+"text": "inúmeros",
+"start": 121.22,
+"end": 121.86,
+"p": 0.975
+},
+{
+"text": "processos",
+"start": 121.86,
+"end": 122.44,
+"p": 0.993
+},
+{
+"text": "químicos",
+"start": 122.44,
+"end": 122.98,
+"p": 0.997
+},
+{
+"text": "e",
+"start": 122.98,
+"end": 123.1,
+"p": 1.0
+},
+{
+"text": "biológicos.",
+"start": 123.1,
+"end": 123.76,
+"p": 0.998
+},
+{
+"text": "Então,",
+"start": 124.68,
+"end": 125.14,
+"p": 0.987
+},
+{
+"text": "depois",
+"start": 125.4,
+"end": 125.46,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 125.46,
+"end": 125.68,
+"p": 0.999
+},
+{
+"text": "cinco",
+"start": 125.68,
+"end": 125.88,
+"p": 0.591
+},
+{
+"text": "segundos,",
+"start": 125.88,
+"end": 126.36,
+"p": 0.995
+},
+{
+"text": "o",
+"start": 126.66,
+"end": 126.76,
+"p": 0.999
+},
+{
+"text": "oxigênio",
+"start": 126.76,
+"end": 127.32,
+"p": 0.999
+},
+{
+"text": "finalmente",
+"start": 127.32,
+"end": 127.88,
+"p": 0.941
+},
+{
+"text": "retornaria.",
+"start": 127.88,
+"end": 128.66,
+"p": 0.993
+},
+{
+"text": "As",
+"start": 128.66,
+"end": 129.5,
+"p": 0.834
+},
+{
+"text": "pessoas",
+"start": 129.5,
+"end": 129.86,
+"p": 1.0
+},
+{
+"text": "voltariam",
+"start": 129.86,
+"end": 130.68,
+"p": 0.869
+},
+{
+"text": "a",
+"start": 130.68,
+"end": 130.8,
+"p": 0.998
+},
+{
+"text": "respirar",
+"start": 130.8,
+"end": 131.22,
+"p": 0.995
+},
+{
+"text": "normalmente,",
+"start": 131.22,
+"end": 131.66,
+"p": 0.986
+},
+{
+"text": "os",
+"start": 132.0,
+"end": 132.14,
+"p": 0.997
+},
+{
+"text": "motores",
+"start": 132.14,
+"end": 132.56,
+"p": 0.988
+},
+{
+"text": "poderiam",
+"start": 132.56,
+"end": 133.04,
+"p": 0.998
+},
+{
+"text": "funcionar",
+"start": 133.04,
+"end": 133.58,
+"p": 0.998
+},
+{
+"text": "novamente",
+"start": 133.58,
+"end": 133.94,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 133.94,
+"end": 134.46,
+"p": 0.767
+},
+{
+"text": "as",
+"start": 134.46,
+"end": 134.6,
+"p": 0.998
+},
+{
+"text": "chamas",
+"start": 134.6,
+"end": 134.94,
+"p": 0.975
+},
+{
+"text": "teriam",
+"start": 134.94,
+"end": 135.26,
+"p": 0.996
+},
+{
+"text": "condições",
+"start": 135.26,
+"end": 135.86,
+"p": 0.993
+},
+{
+"text": "de",
+"start": 135.86,
+"end": 136.12,
+"p": 0.999
+},
+{
+"text": "reacender.",
+"start": 136.12,
+"end": 136.8,
+"p": 0.911
+},
+{
+"text": "Mas",
+"start": 137.46,
+"end": 137.74,
+"p": 0.998
+},
+{
+"text": "os",
+"start": 137.74,
+"end": 137.94,
+"p": 0.934
+},
+{
+"text": "problemas",
+"start": 137.94,
+"end": 138.36,
+"p": 0.998
+},
+{
+"text": "não",
+"start": 138.36,
+"end": 138.72,
+"p": 0.999
+},
+{
+"text": "desapareceriam",
+"start": 138.72,
+"end": 139.62,
+"p": 0.994
+},
+{
+"text": "magicamente.",
+"start": 139.62,
+"end": 140.3,
+"p": 0.934
+},
+{
+"text": "Acidentes",
+"start": 141.0,
+"end": 141.72,
+"p": 0.945
+},
+{
+"text": "durante",
+"start": 141.72,
+"end": 141.94,
+"p": 0.992
+},
+{
+"text": "a",
+"start": 141.94,
+"end": 142.14,
+"p": 0.971
+},
+{
+"text": "interrupção,",
+"start": 142.14,
+"end": 142.76,
+"p": 0.995
+},
+{
+"text": "incêndios",
+"start": 143.06,
+"end": 143.48,
+"p": 0.992
+},
+{
+"text": "apagados",
+"start": 143.48,
+"end": 144.18,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 144.18,
+"end": 144.36,
+"p": 0.981
+},
+{
+"text": "falhas",
+"start": 144.36,
+"end": 144.68,
+"p": 0.995
+},
+{
+"text": "em",
+"start": 144.68,
+"end": 144.88,
+"p": 0.998
+},
+{
+"text": "sistemas",
+"start": 144.88,
+"end": 145.28,
+"p": 0.995
+},
+{
+"text": "de",
+"start": 145.28,
+"end": 145.5,
+"p": 0.999
+},
+{
+"text": "transporte",
+"start": 145.5,
+"end": 146.18,
+"p": 0.998
+},
+{
+"text": "poderiam",
+"start": 146.18,
+"end": 146.72,
+"p": 0.971
+},
+{
+"text": "deixar",
+"start": 146.72,
+"end": 147.04,
+"p": 0.992
+},
+{
+"text": "consequências.",
+"start": 147.04,
+"end": 147.9,
+"p": 0.987
+},
+{
+"text": "E",
+"start": 148.68,
+"end": 148.84,
+"p": 0.964
+},
+{
+"text": "aqui",
+"start": 148.84,
+"end": 149.02,
+"p": 0.99
+},
+{
+"text": "está",
+"start": 149.02,
+"end": 149.26,
+"p": 0.997
+},
+{
+"text": "o",
+"start": 149.26,
+"end": 149.34,
+"p": 0.997
+},
+{
+"text": "detalhe",
+"start": 149.34,
+"end": 149.68,
+"p": 0.998
+},
+{
+"text": "mais",
+"start": 149.68,
+"end": 149.86,
+"p": 1.0
+},
+{
+"text": "curioso.",
+"start": 149.86,
+"end": 150.46,
+"p": 1.0
+},
+{
+"text": "Cinco",
+"start": 150.92,
+"end": 151.22,
+"p": 0.775
+},
+{
+"text": "segundos",
+"start": 151.22,
+"end": 151.64,
+"p": 0.993
+},
+{
+"text": "parecem",
+"start": 151.64,
+"end": 152.32,
+"p": 0.967
+},
+{
+"text": "pouco",
+"start": 152.32,
+"end": 152.54,
+"p": 0.97
+},
+{
+"text": "tempo,",
+"start": 152.54,
+"end": 152.96,
+"p": 0.999
+},
+{
+"text": "mas",
+"start": 153.2,
+"end": 153.42,
+"p": 0.994
+},
+{
+"text": "seriam",
+"start": 153.42,
+"end": 153.7,
+"p": 0.996
+},
+{
+"text": "suficientes",
+"start": 153.7,
+"end": 154.34,
+"p": 0.976
+},
+{
+"text": "para",
+"start": 154.34,
+"end": 154.62,
+"p": 0.994
+},
+{
+"text": "interromper",
+"start": 154.62,
+"end": 155.22,
+"p": 0.992
+},
+{
+"text": "inúmeros",
+"start": 155.22,
+"end": 155.94,
+"p": 0.982
+},
+{
+"text": "processos",
+"start": 155.94,
+"end": 156.58,
+"p": 0.994
+},
+{
+"text": "essenciais",
+"start": 156.58,
+"end": 157.2,
+"p": 0.985
+},
+{
+"text": "à",
+"start": 157.2,
+"end": 157.38,
+"p": 0.942
+},
+{
+"text": "vida",
+"start": 157.38,
+"end": 157.56,
+"p": 0.999
+},
+{
+"text": "moderna.",
+"start": 157.56,
+"end": 158.14,
+"p": 0.992
+},
+{
+"text": "Você",
+"start": 158.14,
+"end": 159.04,
+"p": 0.842
+},
+{
+"text": "conseguiria",
+"start": 159.04,
+"end": 159.86,
+"p": 0.991
+},
+{
+"text": "imaginar",
+"start": 159.86,
+"end": 160.3,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 160.3,
+"end": 160.48,
+"p": 0.992
+},
+{
+"text": "mundo",
+"start": 160.48,
+"end": 160.7,
+"p": 0.998
+},
+{
+"text": "inteiro",
+"start": 160.7,
+"end": 161.04,
+"p": 0.999
+},
+{
+"text": "ficando",
+"start": 161.04,
+"end": 161.6,
+"p": 0.992
+},
+{
+"text": "sem",
+"start": 161.6,
+"end": 161.92,
+"p": 0.995
+},
+{
+"text": "oxigênio",
+"start": 161.92,
+"end": 162.64,
+"p": 0.987
+},
+{
+"text": "ao",
+"start": 162.64,
+"end": 162.74,
+"p": 0.979
+},
+{
+"text": "mesmo",
+"start": 162.74,
+"end": 162.94,
+"p": 0.999
+},
+{
+"text": "tempo?",
+"start": 162.94,
+"end": 163.32,
+"p": 0.999
+}
+]
+}

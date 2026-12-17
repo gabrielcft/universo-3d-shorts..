@@ -58,5 +58,90 @@
   "nota": 0.992,
   "acerto": 1.0,
   "ouvido": "Sem oxigênio disponível, o fogo não conseguiria continuar queimando."
+ },
+ "milhoes": {
+  "nota": 0.98,
+  "acerto": 1.0,
+  "ouvido": "Em apenas alguns instantes, milhões de chamas se apagariam."
+ },
+ "motores": {
+  "nota": 0.953,
+  "acerto": 1.0,
+  "ouvido": "E os motores de carros, a gasolina e diesel também começariam a falhar, porque precisam de oxigênio para queimar combustível."
+ },
+ "ceu": {
+  "nota": 0.987,
+  "acerto": 1.0,
+  "ouvido": "Agora, olhe para o céu."
+ },
+ "avioes": {
+  "nota": 0.994,
+  "acerto": 1.0,
+  "ouvido": "Milhares de aviões estariam voando naquele momento."
+ },
+ "potencia": {
+  "nota": 0.957,
+  "acerto": 1.0,
+  "ouvido": "Como seus motores precisam de oxigênio do ar, eles perderiam potência e deixariam de funcionar normalmente."
+ },
+ "cairiam": {
+  "nota": 0.797,
+  "acerto": 0.875,
+  "ouvido": "mas isso não significa que todos caíram instantaneamente."
+ },
+ "pilotos": {
+  "nota": 0.959,
+  "acerto": 1.0,
+  "ouvido": "Aviões ainda possuem velocidade e sustentação por alguns instantes e os pilotos tentariam controlar a situação."
+ },
+ "oceanos": {
+  "nota": 0.976,
+  "acerto": 1.0,
+  "ouvido": "Os oceanos também seriam afetados."
+ },
+ "peixes": {
+  "nota": 0.991,
+  "acerto": 1.0,
+  "ouvido": "Peixes e outros animais aquáticos dependem do oxigênio dissolvido na água para respirar."
+ },
+ "sofreriam": {
+  "nota": 0.981,
+  "acerto": 1.0,
+  "ouvido": "Se esse oxigênio também desaparecesse, os organismos aquáticos sofreriam imediatamente."
+ },
+ "processos": {
+  "nota": 0.991,
+  "acerto": 1.0,
+  "ouvido": "Além disso, a ausência temporária de oxigênio na atmosfera afetaria inúmeros processos químicos e biológicos."
+ },
+ "retorna": {
+  "nota": 0.934,
+  "acerto": 1.0,
+  "ouvido": "Então, depois de cinco segundos, o oxigênio finalmente retornaria."
+ },
+ "normal": {
+  "nota": 0.972,
+  "acerto": 1.0,
+  "ouvido": "As pessoas voltariam a respirar normalmente, os motores poderiam funcionar novamente e as chamas teriam condições de reacender."
+ },
+ "magica": {
+  "nota": 0.894,
+  "acerto": 1.0,
+  "ouvido": "Mas os problemas não desapareceriam magicamente."
+ },
+ "acidentes": {
+  "nota": 0.983,
+  "acerto": 1.0,
+  "ouvido": "Acidentes durante a interrupção, incêndios apagados e falhas em sistemas de transporte poderiam deixar consequências."
+ },
+ "detalhe": {
+  "nota": 0.971,
+  "acerto": 1.0,
+  "ouvido": "E aqui está o detalhe mais curioso. Cinco segundos parecem pouco tempo, mas seriam suficientes para interromper inúmeros processos essenciais à vida moderna."
+ },
+ "final": {
+  "nota": 0.979,
+  "acerto": 1.0,
+  "ouvido": "Você conseguiria imaginar o mundo inteiro ficando sem oxigênio ao mesmo tempo?"
  }
 }

@@ -242,11 +242,11 @@ const Ocean: React.FC<{ t: number }> = ({ t }) => {
 };
 const Processes: React.FC<{ t: number }> = ({ t }) => {
   const a = B('processos') - 0.05, b = B('retorna') - 0.1;
-  const items = ['respiração celular', 'combustão', 'oxidação', 'fotossíntese → respiração'];
+  const items = ['respiração celular', 'combustão', 'oxidação', 'metabolismo'];
   return (
     <Enter t={t} a={a} b={b} style={{ top: 330, left: 60, right: 60 }}>
       <Panel title="PROCESSOS INTERROMPIDOS" accent={C.gold}>
-        {items.map((k, i) => <Row key={i} first={!i} k={k} v="pausado" c={C.gold} o={at(t, W('processos', 'inúmeros') + i * 0.35)} />)}
+        {items.map((k, i) => <Row key={i} first={!i} k={k} v="pausado" c={C.gold} o={at(t, a + 0.5 + i * 0.6)} />)}
       </Panel>
     </Enter>
   );

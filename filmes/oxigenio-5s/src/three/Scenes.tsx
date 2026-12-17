@@ -96,7 +96,7 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
     case 'air-empty':
     case 'air-return': {
       const { n2, o2: ox } = airAt(air, t * 0.6, o2);
-      const z = shot.id === 'air' ? lerp(16, 9, phase(L, 0, 10)) : shot.id === 'air-empty' ? lerp(12, 8, phase(L, 0, 8)) : lerp(10, 15, phase(L, 0, 6));
+      const z = shot.id === 'air' ? lerp(16, 9, phase(L, 0, 10)) : shot.id === 'air-empty' ? lerp(17, 13, phase(L, 0, 8)) : lerp(14, 18, phase(L, 0, 6));
       return (
         <>
           <Cam pos={[Math.sin(t * 0.08) * 3, Math.cos(t * 0.07) * 2, z]} target={[0, 0, 0]} fov={55} />
