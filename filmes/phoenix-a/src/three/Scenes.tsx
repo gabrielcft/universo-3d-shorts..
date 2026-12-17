@@ -112,14 +112,15 @@ export const Scenes: React.FC<{ t: number }> = ({ t }) => {
       const neptune = RPH * (30 / 1970);
       return (
         <>
-          <Cam pos={[target[0] + d * 0.12, d * 0.18, d]} target={target} fov={50} near={RSGR * 0.5} far={5000} />
+          {/* câmera atrás de Sgr A*, olhando para Phoenix A: o gigante fica sempre ao fundo durante o zoom */}
+          <Cam pos={[target[0] - d * 0.97, d * 0.2, d * 0.14]} target={target} fov={50} near={RSGR * 0.5} far={5000} />
           <Particles data={shell} t={t} twinkle={1} opacity={0.7} />
           {/* Phoenix A: horizon (esfera escura com anel de fótons) */}
           <Glow size={RPH * 4.4} color="#ff8a3a" opacity={0.45} fall={3.2} />
           <mesh><sphereGeometry args={[RPH, 64, 32]} /><meshBasicMaterial color="#000000" /></mesh>
           <mesh rotation={[Math.PI / 2 - 0.25, 0, 0]}><torusGeometry args={[RPH * 1.55, RPH * 0.05, 8, 128]} /><meshBasicMaterial color="#ffb070" transparent opacity={0.9} /></mesh>
           {/* órbita de Netuno, para escala */}
-          <mesh position={[0, 0, RPH * 1.01]}><ringGeometry args={[neptune * 0.92, neptune, 64]} /><meshBasicMaterial color="#5ff3ff" transparent opacity={phase(t, W('vezes', 'massivo'), W('vezes', 'massivo') + 0.4)} depthTest={false} /></mesh>
+          <mesh position={[-RPH * 1.01, 0, 0]} rotation={[0, -Math.PI / 2, 0]}><ringGeometry args={[neptune * 0.92, neptune, 64]} /><meshBasicMaterial color="#5ff3ff" transparent opacity={phase(t, W('vezes', 'massivo'), W('vezes', 'massivo') + 0.4)} depthTest={false} /></mesh>
           {/* Sgr A* */}
           <group position={SGR}>
             <Glow size={RSGR * 5} color="#ff9a5a" opacity={0.8} fall={3} />
