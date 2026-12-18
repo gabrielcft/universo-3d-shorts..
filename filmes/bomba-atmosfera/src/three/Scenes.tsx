@@ -57,13 +57,13 @@ const DARK: Look = { skin: '#1a1210', shirt: '#140e0c', pants: '#100a08', hair: 
 const Goggles: React.FC<{ p: V3; back?: boolean; scale?: number }> = ({ p, back, scale = 1 }) => (
   <mesh position={[p[0], p[1] + 1.74 * scale, p[2] + (back ? -0.14 : 0.14) * scale]} scale={scale} material={std('#0c0c0e', 0.2, 0.6)}><boxGeometry args={[0.3, 0.08, 0.06]} /></mesh>
 );
-const Phone: React.FC<{ p: V3; rotY?: number; t: number; i: number }> = ({ p, rotY = 0, t, i }) => (
-  <group position={[p[0], p[1] + 1.42, p[2]]} rotation={[0, rotY, 0]}>
-    <group position={[0, 0, 0.3]} rotation={[-0.5, 0, 0]}>
-      <mesh material={std('#111317', 0.3, 0.5)}><boxGeometry args={[0.09, 0.17, 0.012]} /></mesh>
-      <mesh position={[0, 0, 0.007]} material={flat(Math.sin(t * 3 + i) > 0.6 ? '#ff5a5a' : '#cfe6ff')}><planeGeometry args={[0.08, 0.155]} /></mesh>
-      <Glow position={[0, 0, 0.05]} size={0.5} color="#bcd9ff" opacity={0.4} fall={5} />
-    </group>
+/** celular segurado na mão (tela voltada para o rosto, +z local) */
+const HandPhone: React.FC<{ t: number; i: number }> = ({ t, i }) => (
+  <group scale={1.5}>
+    <mesh material={std('#111317', 0.3, 0.5)}><boxGeometry args={[0.09, 0.17, 0.012]} /></mesh>
+    <mesh position={[0, 0, 0.007]} material={flat(Math.sin(t * 3 + i) > 0.6 ? '#ff5a5a' : '#cfe6ff')}><planeGeometry args={[0.08, 0.155]} /></mesh>
+    <Glow position={[0, 0, 0.05]} size={0.7} color="#bcd9ff" opacity={0.7} fall={5} />
+    <pointLight position={[0, 0, 0.12]} color="#bcd9ff" intensity={0.6} distance={0.8} decay={2} />
   </group>
 );
 
@@ -395,7 +395,7 @@ function render(id: string, t: number, L: number, D: Data, montage: boolean): Re
           <WarmFog near={30} far={200} />
           <Hemi sky="#ff9a6a" ground="#3a2820" k={0.7} sun={[0, 20, -40]} sunCol="#ff8a4a" />
           <Street len={200} night={0.8} />
-          {pp.map((p, i) => <group key={i}><Person look={D.people[i + 5]} position={p} rotY={Math.sin(i * 3) * 0.5} pose={{ throat: 0.55, eyes: 0.6, breath: Math.sin(t * 3 + i) * 0.4 }} /><Phone p={p} rotY={Math.sin(i * 3) * 0.5} t={t} i={i} /></group>)}
+          {pp.map((p, i) => <group key={i}><Person look={D.people[i + 5]} position={p} rotY={(i % 2 ? 1 : -1) * (0.7 + 0.3 * Math.sin(i * 3))} pose={{ phone: 1, lookUp: -0.35, eyes: 0.6, breath: Math.sin(t * 3 + i) * 0.4 }} hold={<HandPhone t={t} i={i} />} /></group>)}
         </>
       );
     }

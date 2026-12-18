@@ -138,10 +138,10 @@ export function cues(): Cue[] {
   add(S('bunker-door') + 1.3, 'door-heavy', 0.8);
   add(S('bunker-door') + 1.35, 'impact-deep-hard', 0.45);
   add(S('crowd-sky') + 0.1, 'crowd-panic', 0.4, { len: 2.5, fade: 0.6 });
-  add(S('crowd-sky') + 0.2, 'siren', 0.3, { len: 3, fade: 0.8 });
+  // removido a pedido:   add(S('crowd-sky') + 0.2, 'siren', 0.3, { len: 3, fade: 0.8 });
   add(W('perigo', 'perigo') - 0.1, 'cinematic-drum-massive', 0.65);
   add(W('perigo', 'perigo'), 'boom-drop-strong', 0.5);
-  add(W('perigo', 'perigo') + 0.1, 'klaxon', 0.4);
+  // removido a pedido:   add(W('perigo', 'perigo') + 0.1, 'klaxon', 0.4);
 
   // ---- catástrofe global ----
   amb(S('earth-burn'), S('surface'), 'fire-large', 0.45, 12);

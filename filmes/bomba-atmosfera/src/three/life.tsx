@@ -39,10 +39,11 @@ export const looks = (n: number, seed = 3): Look[] => {
 /** pose: walk = fase da passada (rad), stride = amplitude; ears/throat = mãos nos ouvidos/no peito (0..1);
  *  breath = respiração (-1..1); eyes = olhos arregalados (0..1); mouth = boca aberta (0..1); lookUp = cabeça para cima;
  *  arms = braços abertos (alívio); slump = curvar o tronco */
-export type Pose = { walk?: number; stride?: number; ears?: number; throat?: number; breath?: number; eyes?: number; mouth?: number; lookUp?: number; arms?: number; slump?: number; turn?: number };
+const lerpN = (a: number, b: number, k: number) => a + (b - a) * k;
+export type Pose = { walk?: number; stride?: number; ears?: number; throat?: number; breath?: number; eyes?: number; mouth?: number; lookUp?: number; arms?: number; slump?: number; turn?: number; phone?: number };
 
-export const Person: React.FC<{ look: Look; position?: V3; rotY?: number; scale?: number; pose?: Pose }> = ({ look, position = [0, 0, 0], rotY = 0, scale = 1, pose = {} }) => {
-  const { walk = 0, stride = 0, ears = 0, throat = 0, breath = 0, eyes = 0, mouth = 0, lookUp = 0, arms = 0, slump = 0, turn = 0 } = pose;
+export const Person: React.FC<{ look: Look; position?: V3; rotY?: number; scale?: number; pose?: Pose; hold?: React.ReactNode }> = ({ look, position = [0, 0, 0], rotY = 0, scale = 1, pose = {}, hold }) => {
+  const { walk = 0, stride = 0, ears = 0, throat = 0, breath = 0, eyes = 0, mouth = 0, lookUp = 0, arms = 0, slump = 0, turn = 0, phone = 0 } = pose;
   const sw = Math.sin(walk) * stride;
   const bob = Math.abs(Math.cos(walk)) * stride * 0.05;
   const skin = std(look.skin, 0.7), shirt = std(look.shirt, 0.75), pants = std(look.pants, 0.8), hair = std(look.hair, 0.9);
@@ -54,12 +55,14 @@ export const Person: React.FC<{ look: Look; position?: V3; rotY?: number; scale?
     const sz = side * (0.12 + ears * 1.85 + throat * -0.35 + arms * 1.9);
     const ex = -0.25 * stride - throat * 1.7;
     const ez = side * (-ears * 2.35);
+    const ph = side === 1 ? phone : 0;
     return (
-      <group position={[side * 0.25, 0.6, 0]} rotation={[sx, 0, sz]}>
+      <group position={[side * 0.25, 0.6, 0]} rotation={[lerpN(sx, -0.35, ph), 0, lerpN(sz, side * 0.06, ph)]}>
         <mesh position={[0, -0.16, 0]} material={shirt}><capsuleGeometry args={[0.07, 0.2, 4, 10]} /></mesh>
-        <group position={[0, -0.33, 0]} rotation={[ex, 0, ez]}>
+        <group position={[0, -0.33, 0]} rotation={[lerpN(ex, -1.5, ph), 0, lerpN(ez, 0, ph)]}>
           <mesh position={[0, -0.15, 0]} material={skin}><capsuleGeometry args={[0.058, 0.2, 4, 10]} /></mesh>
           <mesh position={[0, -0.32, 0]} material={skin}><sphereGeometry args={[0.07, 12, 10]} /></mesh>
+          {ph > 0 && hold ? <group position={[0, -0.36, 0.02]} rotation={[-0.64, 0, 0]}>{hold}</group> : null}
         </group>
       </group>
     );
