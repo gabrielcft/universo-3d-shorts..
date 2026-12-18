@@ -1,0 +1,8 @@
+[
+ {"id":"inicio","prompt":"dark suspenseful cinematic trailer intro, deep sub bass drones, ticking pulse, ominous low brass hits, rising dread, no vocals","dur":24,"seeds":[1,2]},
+ {"id":"reacao","prompt":"tense driving electronic science thriller music, pulsing arpeggiated synth, urgent hi-hats, building energy, 120 bpm, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"mundo","prompt":"urgent breaking news style cinematic music, staccato strings ostinato, heavy percussion, alarm-like synth, chaotic tension, 128 bpm, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"catastrofe","prompt":"massive apocalyptic epic orchestral trailer music, huge taiko drums, choir pads, distorted braams, powerful and dark, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"revelacao","prompt":"mysterious historical documentary music, 1940s vintage piano and soft strings, curious ticking rhythm, intrigue, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"ciencia","prompt":"uplifting inspiring cinematic electronic music, bright synth plucks, hopeful strings, driving beat, sense of wonder and relief, 118 bpm, no vocals","dur":30,"seeds":[1,2]}
+]

@@ -1,0 +1,8 @@
+node_modules/
+build/
+out/
+audio/*.original.wav
+node_modules
+audio/take*
+public/sfx/
+audio/musica/*.wav

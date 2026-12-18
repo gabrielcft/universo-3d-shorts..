@@ -1,0 +1,22 @@
+{
+ "titulo": {
+  "nota": 0.95,
+  "acerto": 1.0,
+  "ouvido": "E se uma bomba nuclear colocasse fogo na atmosfera da Terra?"
+ },
+ "imagine": {
+  "nota": 0.981,
+  "acerto": 1.0,
+  "ouvido": "Imagine que uma bomba nuclear acaba de ser detonada."
+ },
+ "diferente": {
+  "nota": 0.921,
+  "acerto": 1.0,
+  "ouvido": "Mas, dessa vez, algo completamente diferente acontece."
+ },
+ "energia": {
+  "nota": 0.978,
+  "acerto": 1.0,
+  "ouvido": "A explosão libera uma quantidade absurda de energia aquecendo o ar ao redor a temperaturas extremas."
+ }
+}

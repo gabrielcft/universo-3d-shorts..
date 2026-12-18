@@ -1,0 +1,39 @@
+titulo: "E SE UMA BOMBA NUCLEAR COLOCASSE FOGO NA ATMOSFERA DA TERRA?"
+narracao: {servico: voicestudio, modelo: "k2-fsa/OmniVoice", voz: "narrador do canal (anima-o-crist-/assets/vozes/narrador.wav)"}
+# texto = como aparece na legenda; fala = como a voz deve ler (quando diferente); secao = pausa maior antes
+cenas:
+  - {id: titulo, texto: "E se uma bomba nuclear colocasse fogo na atmosfera da Terra?"}
+  # [0:00] O INÍCIO DO PESADELO
+  - {id: imagine, secao: true, texto: "Imagine que uma bomba nuclear acaba de ser detonada."}
+  - {id: diferente, texto: "Mas, dessa vez, algo completamente diferente acontece."}
+  - {id: energia, texto: "A explosão libera uma quantidade absurda de energia, aquecendo o ar ao redor a temperaturas extremas."}
+  - {id: cientistas, texto: "Os cientistas começam a perceber algo assustador: uma reação inesperada pode estar começando na atmosfera."}
+  - {id: parar, texto: "E se o fogo não parar?"}
+  # [0:20] A REAÇÃO COMEÇA
+  - {id: calor, secao: true, texto: "O calor extremo poderia, em teoria, provocar reações nucleares envolvendo elementos presentes no ar, principalmente o nitrogênio."}
+  - {id: medo, texto: "E existe um medo ainda maior: que essas reações liberem energia suficiente para provocar novas reações."}
+  - {id: fonte, texto: "Se isso acontecesse, a atmosfera poderia se transformar em uma gigantesca fonte de energia."}
+  - {id: ceu, texto: "O céu inteiro estaria prestes a se tornar uma ameaça."}
+  # [0:50] O MUNDO PERCEBE
+  - {id: instrumentos, secao: true, texto: "Imagine os cientistas observando os instrumentos enquanto tentam entender o que está acontecendo."}
+  - {id: noticias, texto: "As notícias começam a se espalhar."}
+  - {id: pessoas, texto: "Pessoas saem de suas casas e olham para o céu, enquanto governos tentam descobrir se existe alguma maneira de impedir o fenômeno."}
+  - {id: abrigos, texto: "Se a reação continuasse se espalhando, não haveria montanhas, oceanos ou abrigos capazes de proteger a humanidade."}
+  - {id: perigo, texto: "O planeta inteiro estaria em perigo."}
+  # [1:20] UMA CATÁSTROFE GLOBAL
+  - {id: descontrolada, secao: true, texto: "Agora imagine o que aconteceria se a atmosfera realmente entrasse em uma reação nuclear descontrolada."}
+  - {id: superficie, texto: "A energia liberada poderia transformar completamente as condições da superfície terrestre."}
+  - {id: vida, texto: "A vida como conhecemos deixaria de existir."}
+  - {id: onde, texto: "Não importaria onde você estivesse: a ameaça estaria ao redor de todo o planeta."}
+  - {id: unica, texto: "E tudo teria começado com uma única explosão."}
+  # [1:55] A REVELAÇÃO
+  - {id: interessante, secao: true, texto: "Mas aqui vem a parte mais interessante."}
+  - {id: inventada, texto: "Essa história não é completamente inventada."}
+  - {id: manhattan, texto: "Durante o desenvolvimento da primeira bomba atômica, cientistas do Projeto Manhattan realmente investigaram a possibilidade de uma explosão nuclear incendiar a atmosfera."}
+  - {id: nitrogenio, texto: "O medo era que reações nucleares envolvendo o nitrogênio pudessem se tornar autossustentáveis."}
+  # [2:20] O QUE A CIÊNCIA DESCOBRIU
+  - {id: calculos, secao: true, texto: "Mas os cálculos mostraram que isso não aconteceria."}
+  - {id: cadeia, texto: "As reações não conseguiriam liberar energia suficiente para sustentar uma reação em cadeia na atmosfera."}
+  - {id: descartada, texto: "Portanto, a possibilidade de incendiar o planeta dessa maneira foi descartada pelos cientistas."}
+  - {id: assustador, texto: "O mais assustador é que, antes de explodirem a primeira bomba atômica, eles realmente precisaram investigar se poderiam destruir o mundo com ela."}
+  - {id: final, texto: "E essa é uma das histórias mais surpreendentes da ciência."}
