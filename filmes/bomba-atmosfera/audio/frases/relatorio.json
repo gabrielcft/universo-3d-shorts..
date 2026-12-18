@@ -18,5 +18,25 @@
   "nota": 0.978,
   "acerto": 1.0,
   "ouvido": "A explosão libera uma quantidade absurda de energia aquecendo o ar ao redor a temperaturas extremas."
+ },
+ "cientistas": {
+  "nota": 0.986,
+  "acerto": 1.0,
+  "ouvido": "Os cientistas começam a perceber algo assustador. Uma reação inesperada pode estar começando na atmosfera."
+ },
+ "parar": {
+  "nota": 0.964,
+  "acerto": 1.0,
+  "ouvido": "E se o fogo não parar?"
+ },
+ "calor": {
+  "nota": 0.979,
+  "acerto": 1.0,
+  "ouvido": "O calor extremo poderia, em teoria, provocar reações nucleares envolvendo elementos presentes no ar, principalmente o nitrogênio."
+ },
+ "medo": {
+  "nota": 0.923,
+  "acerto": 1.0,
+  "ouvido": "e existe um medo ainda maior que essas reações liberem energia suficiente para provocar novas reações."
  }
 }
