@@ -6,3 +6,5 @@ node_modules
 audio/take*
 public/sfx/
 audio/musica/*.wav
+audio/musica/log.txt
+audio/narrar.log
