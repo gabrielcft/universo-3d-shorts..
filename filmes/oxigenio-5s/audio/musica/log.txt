@@ -8,3 +8,7 @@ pessoas-2.wav 120s
 chamas-1.wav 158s
 chamas-2.wav 186s
 avioes-1.wav 124s
+avioes-2.wav 821s
+[transformers] Model config: pad_token_id must be `None` or an integer within the vocabulary (between 0 and 2047), got 2048. This may result in unexpected behavior.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 2047), got 2048. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/611 [00:00<?, ?it/s]Loading weights:   2%|▏         | 15/611 [00:00<00:10, 56.83it/s]Loading weights:   6%|▌         | 36/611 [00:00<00:05, 103.38it/s]Loading weights:   8%|▊         | 49/611 [00:01<00:17, 31.50it/s] Loading weights:   9%|▉         | 57/611 [00:02<00:33, 16.38it/s]Loading weights:  10%|█         | 62/611 [00:03<00:37, 14.53it/s]Loading weights:  11%|█         | 66/611 [00:03<00:34, 15.65it/s]Loading weights:  11%|█▏        | 70/611 [00:03<00:35, 15.05it/s]Loading weights:  12%|█▏        | 75/611 [00:03<00:33, 15.99it/s]Loading weights:  13%|█▎        | 78/611 [00:03<00:31, 17.10it/s]Loading weights:  13%|█▎        | 81/611 [00:04<00:42, 12.38it/s]Loading weights:  14%|█▎        | 83/611 [00:04<00:55,  9.43it/s]Loading weights:  14%|█▍        | 85/611 [00:05<01:05,  8.07it/s]Loading weights:  15%|█▌        | 92/611 [00:05<00:52,  9.81it/s]
