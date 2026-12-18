@@ -38,5 +38,20 @@
   "nota": 0.923,
   "acerto": 1.0,
   "ouvido": "e existe um medo ainda maior que essas reações liberem energia suficiente para provocar novas reações."
+ },
+ "fonte": {
+  "nota": 0.996,
+  "acerto": 1.0,
+  "ouvido": "Se isso acontecesse, a atmosfera poderia se transformar em uma gigantesca fonte de energia."
+ },
+ "ceu": {
+  "nota": 0.984,
+  "acerto": 1.0,
+  "ouvido": "O céu inteiro estaria prestes a se tornar uma ameaça."
+ },
+ "instrumentos": {
+  "nota": 0.976,
+  "acerto": 1.0,
+  "ouvido": "Imagine os cientistas observando os instrumentos enquanto tentam entender o que está acontecendo."
  }
 }
