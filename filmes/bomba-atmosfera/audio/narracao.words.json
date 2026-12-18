@@ -1,0 +1,2146 @@
+{
+"words": [
+{
+"text": "E",
+"start": 0.0,
+"end": 0.3,
+"p": 0.661
+},
+{
+"text": "se",
+"start": 0.3,
+"end": 0.36,
+"p": 0.927
+},
+{
+"text": "uma",
+"start": 0.36,
+"end": 0.54,
+"p": 0.997
+},
+{
+"text": "bomba",
+"start": 0.54,
+"end": 0.88,
+"p": 0.996
+},
+{
+"text": "nuclear",
+"start": 0.88,
+"end": 1.3,
+"p": 0.985
+},
+{
+"text": "colocasse",
+"start": 1.3,
+"end": 1.84,
+"p": 0.988
+},
+{
+"text": "fogo",
+"start": 1.84,
+"end": 2.22,
+"p": 0.992
+},
+{
+"text": "na",
+"start": 2.22,
+"end": 2.34,
+"p": 0.999
+},
+{
+"text": "atmosfera",
+"start": 2.34,
+"end": 2.96,
+"p": 0.996
+},
+{
+"text": "da",
+"start": 2.96,
+"end": 3.2,
+"p": 0.994
+},
+{
+"text": "Terra?",
+"start": 3.2,
+"end": 3.58,
+"p": 0.843
+},
+{
+"text": "Imagine",
+"start": 4.44,
+"end": 4.9,
+"p": 0.878
+},
+{
+"text": "que",
+"start": 4.9,
+"end": 5.18,
+"p": 0.999
+},
+{
+"text": "uma",
+"start": 5.18,
+"end": 5.32,
+"p": 0.999
+},
+{
+"text": "bomba",
+"start": 5.32,
+"end": 5.68,
+"p": 0.997
+},
+{
+"text": "nuclear",
+"start": 5.68,
+"end": 6.12,
+"p": 0.994
+},
+{
+"text": "acaba",
+"start": 6.12,
+"end": 6.36,
+"p": 0.98
+},
+{
+"text": "de",
+"start": 6.36,
+"end": 6.6,
+"p": 0.999
+},
+{
+"text": "ser",
+"start": 6.6,
+"end": 6.74,
+"p": 0.999
+},
+{
+"text": "detonada.",
+"start": 6.74,
+"end": 7.38,
+"p": 0.99
+},
+{
+"text": "Mas",
+"start": 7.94,
+"end": 8.26,
+"p": 0.987
+},
+{
+"text": "dessa",
+"start": 8.26,
+"end": 8.46,
+"p": 0.637
+},
+{
+"text": "vez,",
+"start": 8.46,
+"end": 8.8,
+"p": 1.0
+},
+{
+"text": "algo",
+"start": 9.2,
+"end": 9.38,
+"p": 0.999
+},
+{
+"text": "completamente",
+"start": 9.38,
+"end": 10.02,
+"p": 0.998
+},
+{
+"text": "diferente",
+"start": 10.02,
+"end": 10.46,
+"p": 0.999
+},
+{
+"text": "acontece.",
+"start": 10.46,
+"end": 11.12,
+"p": 0.999
+},
+{
+"text": "A",
+"start": 11.76,
+"end": 11.98,
+"p": 0.995
+},
+{
+"text": "explosão",
+"start": 11.98,
+"end": 12.46,
+"p": 0.998
+},
+{
+"text": "libera",
+"start": 12.46,
+"end": 12.9,
+"p": 0.998
+},
+{
+"text": "uma",
+"start": 12.9,
+"end": 13.02,
+"p": 0.999
+},
+{
+"text": "quantidade",
+"start": 13.02,
+"end": 13.42,
+"p": 0.998
+},
+{
+"text": "absurda",
+"start": 13.42,
+"end": 14.32,
+"p": 0.981
+},
+{
+"text": "de",
+"start": 14.32,
+"end": 14.44,
+"p": 0.997
+},
+{
+"text": "energia",
+"start": 14.44,
+"end": 14.86,
+"p": 1.0
+},
+{
+"text": "aquecendo",
+"start": 14.86,
+"end": 15.56,
+"p": 0.94
+},
+{
+"text": "o",
+"start": 15.56,
+"end": 15.76,
+"p": 0.973
+},
+{
+"text": "ar",
+"start": 15.76,
+"end": 15.86,
+"p": 0.997
+},
+{
+"text": "ao",
+"start": 15.86,
+"end": 15.98,
+"p": 0.998
+},
+{
+"text": "redor",
+"start": 15.98,
+"end": 16.26,
+"p": 0.995
+},
+{
+"text": "a",
+"start": 16.26,
+"end": 16.4,
+"p": 0.913
+},
+{
+"text": "temperaturas",
+"start": 16.4,
+"end": 17.02,
+"p": 0.983
+},
+{
+"text": "extremas.",
+"start": 17.02,
+"end": 17.66,
+"p": 0.97
+},
+{
+"text": "Os",
+"start": 18.38,
+"end": 18.58,
+"p": 0.975
+},
+{
+"text": "cientistas",
+"start": 18.58,
+"end": 19.06,
+"p": 0.987
+},
+{
+"text": "começam",
+"start": 19.06,
+"end": 19.6,
+"p": 0.997
+},
+{
+"text": "a",
+"start": 19.6,
+"end": 19.68,
+"p": 0.996
+},
+{
+"text": "perceber",
+"start": 19.68,
+"end": 20.06,
+"p": 0.998
+},
+{
+"text": "algo",
+"start": 20.06,
+"end": 20.44,
+"p": 0.998
+},
+{
+"text": "assustador.",
+"start": 20.44,
+"end": 21.14,
+"p": 0.994
+},
+{
+"text": "Uma",
+"start": 21.48,
+"end": 21.7,
+"p": 0.992
+},
+{
+"text": "reação",
+"start": 21.7,
+"end": 22.18,
+"p": 0.997
+},
+{
+"text": "inesperada",
+"start": 22.18,
+"end": 22.92,
+"p": 0.994
+},
+{
+"text": "pode",
+"start": 22.92,
+"end": 23.2,
+"p": 0.999
+},
+{
+"text": "estar",
+"start": 23.2,
+"end": 23.5,
+"p": 0.993
+},
+{
+"text": "começando",
+"start": 23.5,
+"end": 24.08,
+"p": 0.999
+},
+{
+"text": "na",
+"start": 24.08,
+"end": 24.22,
+"p": 0.998
+},
+{
+"text": "atmosfera.",
+"start": 24.22,
+"end": 24.86,
+"p": 0.999
+},
+{
+"text": "E",
+"start": 25.38,
+"end": 25.6,
+"p": 0.992
+},
+{
+"text": "se",
+"start": 25.6,
+"end": 25.68,
+"p": 0.967
+},
+{
+"text": "o",
+"start": 25.68,
+"end": 25.76,
+"p": 0.998
+},
+{
+"text": "fogo",
+"start": 25.76,
+"end": 26.2,
+"p": 0.997
+},
+{
+"text": "não",
+"start": 26.2,
+"end": 26.32,
+"p": 0.999
+},
+{
+"text": "parar,",
+"start": 26.32,
+"end": 26.68,
+"p": 0.993
+},
+{
+"text": "O",
+"start": 27.52,
+"end": 27.9,
+"p": 0.35
+},
+{
+"text": "calor",
+"start": 27.9,
+"end": 28.2,
+"p": 0.984
+},
+{
+"text": "extremo",
+"start": 28.2,
+"end": 28.74,
+"p": 0.959
+},
+{
+"text": "poderia,",
+"start": 28.74,
+"end": 29.24,
+"p": 0.989
+},
+{
+"text": "em",
+"start": 29.36,
+"end": 29.48,
+"p": 0.997
+},
+{
+"text": "teoria,",
+"start": 29.48,
+"end": 29.86,
+"p": 0.992
+},
+{
+"text": "provocar",
+"start": 30.2,
+"end": 30.66,
+"p": 0.98
+},
+{
+"text": "reações",
+"start": 30.66,
+"end": 31.02,
+"p": 0.992
+},
+{
+"text": "nucleares",
+"start": 31.02,
+"end": 31.66,
+"p": 0.988
+},
+{
+"text": "envolvendo",
+"start": 31.66,
+"end": 32.36,
+"p": 0.99
+},
+{
+"text": "elementos",
+"start": 32.36,
+"end": 32.66,
+"p": 0.993
+},
+{
+"text": "presentes",
+"start": 32.66,
+"end": 33.38,
+"p": 0.992
+},
+{
+"text": "no",
+"start": 33.38,
+"end": 33.56,
+"p": 0.997
+},
+{
+"text": "ar,",
+"start": 33.56,
+"end": 33.76,
+"p": 0.994
+},
+{
+"text": "principalmente",
+"start": 33.92,
+"end": 34.48,
+"p": 0.996
+},
+{
+"text": "o",
+"start": 34.48,
+"end": 34.68,
+"p": 0.98
+},
+{
+"text": "nitrogênio.",
+"start": 34.68,
+"end": 35.3,
+"p": 0.956
+},
+{
+"text": "E",
+"start": 35.9,
+"end": 36.16,
+"p": 0.957
+},
+{
+"text": "existe",
+"start": 36.16,
+"end": 36.54,
+"p": 0.988
+},
+{
+"text": "um",
+"start": 36.54,
+"end": 36.72,
+"p": 0.975
+},
+{
+"text": "medo",
+"start": 36.72,
+"end": 36.94,
+"p": 0.966
+},
+{
+"text": "ainda",
+"start": 36.94,
+"end": 37.22,
+"p": 0.981
+},
+{
+"text": "maior",
+"start": 37.22,
+"end": 37.68,
+"p": 0.999
+},
+{
+"text": "que",
+"start": 37.68,
+"end": 38.0,
+"p": 0.862
+},
+{
+"text": "essas",
+"start": 38.0,
+"end": 38.22,
+"p": 0.991
+},
+{
+"text": "reações",
+"start": 38.22,
+"end": 38.7,
+"p": 0.997
+},
+{
+"text": "liberem",
+"start": 38.7,
+"end": 39.22,
+"p": 0.772
+},
+{
+"text": "energia",
+"start": 39.22,
+"end": 39.56,
+"p": 0.997
+},
+{
+"text": "suficiente",
+"start": 39.56,
+"end": 40.16,
+"p": 0.952
+},
+{
+"text": "para",
+"start": 40.16,
+"end": 40.5,
+"p": 0.993
+},
+{
+"text": "provocar",
+"start": 40.5,
+"end": 41.04,
+"p": 0.995
+},
+{
+"text": "novas",
+"start": 41.04,
+"end": 41.4,
+"p": 0.996
+},
+{
+"text": "reações.",
+"start": 41.4,
+"end": 41.82,
+"p": 0.998
+},
+{
+"text": "Se",
+"start": 42.64,
+"end": 42.9,
+"p": 0.997
+},
+{
+"text": "isso",
+"start": 42.9,
+"end": 43.08,
+"p": 0.998
+},
+{
+"text": "acontecesse,",
+"start": 43.08,
+"end": 43.9,
+"p": 0.991
+},
+{
+"text": "a",
+"start": 44.12,
+"end": 44.18,
+"p": 0.997
+},
+{
+"text": "atmosfera",
+"start": 44.18,
+"end": 44.72,
+"p": 0.993
+},
+{
+"text": "poderia",
+"start": 44.72,
+"end": 45.18,
+"p": 0.996
+},
+{
+"text": "se",
+"start": 45.18,
+"end": 45.4,
+"p": 0.997
+},
+{
+"text": "transformar",
+"start": 45.4,
+"end": 45.96,
+"p": 0.997
+},
+{
+"text": "em",
+"start": 45.96,
+"end": 46.08,
+"p": 0.996
+},
+{
+"text": "uma",
+"start": 46.08,
+"end": 46.2,
+"p": 0.999
+},
+{
+"text": "gigantesca",
+"start": 46.2,
+"end": 46.82,
+"p": 0.994
+},
+{
+"text": "fonte",
+"start": 46.82,
+"end": 47.24,
+"p": 0.996
+},
+{
+"text": "de",
+"start": 47.24,
+"end": 47.4,
+"p": 0.998
+},
+{
+"text": "energia.",
+"start": 47.4,
+"end": 47.82,
+"p": 1.0
+},
+{
+"text": "O",
+"start": 48.46,
+"end": 48.66,
+"p": 0.996
+},
+{
+"text": "céu",
+"start": 48.66,
+"end": 48.92,
+"p": 0.995
+},
+{
+"text": "inteiro",
+"start": 48.92,
+"end": 49.32,
+"p": 0.999
+},
+{
+"text": "estaria",
+"start": 49.32,
+"end": 49.78,
+"p": 0.992
+},
+{
+"text": "prestes",
+"start": 49.78,
+"end": 50.32,
+"p": 0.975
+},
+{
+"text": "a",
+"start": 50.32,
+"end": 50.44,
+"p": 0.992
+},
+{
+"text": "se",
+"start": 50.44,
+"end": 50.54,
+"p": 0.998
+},
+{
+"text": "tornar",
+"start": 50.54,
+"end": 50.8,
+"p": 0.996
+},
+{
+"text": "uma",
+"start": 50.8,
+"end": 51.04,
+"p": 0.997
+},
+{
+"text": "ameaça.",
+"start": 51.04,
+"end": 51.58,
+"p": 0.96
+},
+{
+"text": "Imagine",
+"start": 52.36,
+"end": 52.94,
+"p": 0.971
+},
+{
+"text": "os",
+"start": 52.94,
+"end": 53.16,
+"p": 0.973
+},
+{
+"text": "cientistas",
+"start": 53.16,
+"end": 53.72,
+"p": 0.982
+},
+{
+"text": "observando",
+"start": 53.72,
+"end": 54.42,
+"p": 0.997
+},
+{
+"text": "os",
+"start": 54.42,
+"end": 54.56,
+"p": 0.998
+},
+{
+"text": "instrumentos",
+"start": 54.56,
+"end": 55.34,
+"p": 0.999
+},
+{
+"text": "enquanto",
+"start": 55.34,
+"end": 55.76,
+"p": 0.823
+},
+{
+"text": "tentam",
+"start": 55.76,
+"end": 56.24,
+"p": 0.989
+},
+{
+"text": "entender",
+"start": 56.24,
+"end": 56.68,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 56.68,
+"end": 56.98,
+"p": 0.999
+},
+{
+"text": "que",
+"start": 56.98,
+"end": 57.1,
+"p": 0.999
+},
+{
+"text": "está",
+"start": 57.1,
+"end": 57.38,
+"p": 0.996
+},
+{
+"text": "acontecendo.",
+"start": 57.38,
+"end": 57.98,
+"p": 0.999
+},
+{
+"text": "As",
+"start": 58.68,
+"end": 58.88,
+"p": 0.982
+},
+{
+"text": "notícias",
+"start": 58.88,
+"end": 59.32,
+"p": 0.999
+},
+{
+"text": "começam",
+"start": 59.32,
+"end": 59.82,
+"p": 0.997
+},
+{
+"text": "a",
+"start": 59.82,
+"end": 59.94,
+"p": 0.999
+},
+{
+"text": "se",
+"start": 59.94,
+"end": 60.02,
+"p": 0.999
+},
+{
+"text": "espalhar.",
+"start": 60.02,
+"end": 60.4,
+"p": 0.994
+},
+{
+"text": "Pessoas",
+"start": 61.02,
+"end": 61.5,
+"p": 0.992
+},
+{
+"text": "saem",
+"start": 61.5,
+"end": 61.82,
+"p": 0.996
+},
+{
+"text": "de",
+"start": 61.82,
+"end": 61.94,
+"p": 0.998
+},
+{
+"text": "suas",
+"start": 61.94,
+"end": 62.16,
+"p": 0.997
+},
+{
+"text": "casas",
+"start": 62.16,
+"end": 62.74,
+"p": 0.998
+},
+{
+"text": "e",
+"start": 62.74,
+"end": 62.94,
+"p": 0.982
+},
+{
+"text": "olham",
+"start": 62.94,
+"end": 63.22,
+"p": 0.988
+},
+{
+"text": "para",
+"start": 63.22,
+"end": 63.44,
+"p": 0.998
+},
+{
+"text": "o",
+"start": 63.44,
+"end": 63.58,
+"p": 0.999
+},
+{
+"text": "céu,",
+"start": 63.58,
+"end": 63.92,
+"p": 0.995
+},
+{
+"text": "enquanto",
+"start": 64.08,
+"end": 64.48,
+"p": 0.999
+},
+{
+"text": "governos",
+"start": 64.48,
+"end": 65.16,
+"p": 0.963
+},
+{
+"text": "tentam",
+"start": 65.16,
+"end": 65.44,
+"p": 0.998
+},
+{
+"text": "descobrir",
+"start": 65.44,
+"end": 65.94,
+"p": 0.996
+},
+{
+"text": "se",
+"start": 65.94,
+"end": 66.14,
+"p": 0.997
+},
+{
+"text": "existe",
+"start": 66.14,
+"end": 66.48,
+"p": 0.999
+},
+{
+"text": "alguma",
+"start": 66.48,
+"end": 66.84,
+"p": 0.993
+},
+{
+"text": "maneira",
+"start": 66.84,
+"end": 67.28,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 67.28,
+"end": 67.5,
+"p": 0.999
+},
+{
+"text": "impedir",
+"start": 67.5,
+"end": 67.96,
+"p": 0.995
+},
+{
+"text": "o",
+"start": 67.96,
+"end": 68.06,
+"p": 0.997
+},
+{
+"text": "fenômeno.",
+"start": 68.06,
+"end": 68.6,
+"p": 0.995
+},
+{
+"text": "Se",
+"start": 69.24,
+"end": 69.48,
+"p": 0.995
+},
+{
+"text": "a",
+"start": 69.48,
+"end": 69.58,
+"p": 0.999
+},
+{
+"text": "reação",
+"start": 69.58,
+"end": 69.92,
+"p": 0.997
+},
+{
+"text": "continuasse",
+"start": 69.92,
+"end": 70.58,
+"p": 0.994
+},
+{
+"text": "se",
+"start": 70.58,
+"end": 70.8,
+"p": 0.989
+},
+{
+"text": "espalhando,",
+"start": 70.8,
+"end": 71.34,
+"p": 0.994
+},
+{
+"text": "não",
+"start": 71.58,
+"end": 71.68,
+"p": 0.998
+},
+{
+"text": "haveria",
+"start": 71.68,
+"end": 72.06,
+"p": 0.995
+},
+{
+"text": "montanhas,",
+"start": 72.06,
+"end": 72.66,
+"p": 0.989
+},
+{
+"text": "oceanos",
+"start": 72.92,
+"end": 73.54,
+"p": 0.95
+},
+{
+"text": "ou",
+"start": 73.54,
+"end": 73.74,
+"p": 0.963
+},
+{
+"text": "abrigos",
+"start": 73.74,
+"end": 74.26,
+"p": 0.995
+},
+{
+"text": "capazes",
+"start": 74.26,
+"end": 74.94,
+"p": 0.941
+},
+{
+"text": "de",
+"start": 74.94,
+"end": 75.04,
+"p": 1.0
+},
+{
+"text": "proteger",
+"start": 75.04,
+"end": 75.48,
+"p": 0.998
+},
+{
+"text": "a",
+"start": 75.48,
+"end": 75.6,
+"p": 0.988
+},
+{
+"text": "humanidade.",
+"start": 75.6,
+"end": 76.18,
+"p": 0.993
+},
+{
+"text": "O",
+"start": 76.74,
+"end": 76.88,
+"p": 0.996
+},
+{
+"text": "planeta",
+"start": 76.88,
+"end": 77.14,
+"p": 0.995
+},
+{
+"text": "inteiro",
+"start": 77.14,
+"end": 77.68,
+"p": 0.991
+},
+{
+"text": "estaria",
+"start": 77.68,
+"end": 78.28,
+"p": 0.994
+},
+{
+"text": "em",
+"start": 78.28,
+"end": 78.38,
+"p": 1.0
+},
+{
+"text": "perigo.",
+"start": 78.38,
+"end": 78.78,
+"p": 0.998
+},
+{
+"text": "Agora",
+"start": 79.56,
+"end": 80.04,
+"p": 0.996
+},
+{
+"text": "imagine",
+"start": 80.04,
+"end": 80.52,
+"p": 0.467
+},
+{
+"text": "o",
+"start": 80.52,
+"end": 80.66,
+"p": 0.996
+},
+{
+"text": "que",
+"start": 80.66,
+"end": 80.74,
+"p": 0.999
+},
+{
+"text": "aconteceria",
+"start": 80.74,
+"end": 81.56,
+"p": 0.997
+},
+{
+"text": "se",
+"start": 81.56,
+"end": 81.9,
+"p": 0.972
+},
+{
+"text": "a",
+"start": 81.9,
+"end": 82.0,
+"p": 0.99
+},
+{
+"text": "atmosfera",
+"start": 82.0,
+"end": 82.48,
+"p": 0.994
+},
+{
+"text": "realmente",
+"start": 82.48,
+"end": 82.9,
+"p": 0.05
+},
+{
+"text": "entrasse",
+"start": 82.9,
+"end": 83.54,
+"p": 0.831
+},
+{
+"text": "em",
+"start": 83.54,
+"end": 83.62,
+"p": 0.989
+},
+{
+"text": "uma",
+"start": 83.62,
+"end": 83.78,
+"p": 0.999
+},
+{
+"text": "reação",
+"start": 83.78,
+"end": 84.16,
+"p": 0.997
+},
+{
+"text": "nuclear",
+"start": 84.16,
+"end": 84.64,
+"p": 0.975
+},
+{
+"text": "descontrolada.",
+"start": 84.64,
+"end": 85.6,
+"p": 0.993
+},
+{
+"text": "A",
+"start": 86.24,
+"end": 86.4,
+"p": 0.995
+},
+{
+"text": "energia",
+"start": 86.4,
+"end": 86.8,
+"p": 0.995
+},
+{
+"text": "liberada",
+"start": 86.8,
+"end": 87.52,
+"p": 0.998
+},
+{
+"text": "poderia",
+"start": 87.52,
+"end": 88.1,
+"p": 0.981
+},
+{
+"text": "transformar",
+"start": 88.1,
+"end": 88.8,
+"p": 0.997
+},
+{
+"text": "completamente",
+"start": 88.8,
+"end": 89.46,
+"p": 0.994
+},
+{
+"text": "as",
+"start": 89.46,
+"end": 89.76,
+"p": 0.991
+},
+{
+"text": "condições",
+"start": 89.76,
+"end": 90.22,
+"p": 0.998
+},
+{
+"text": "da",
+"start": 90.22,
+"end": 90.42,
+"p": 0.987
+},
+{
+"text": "superfície",
+"start": 90.42,
+"end": 91.0,
+"p": 0.968
+},
+{
+"text": "terrestre.",
+"start": 91.0,
+"end": 91.6,
+"p": 0.992
+},
+{
+"text": "A",
+"start": 92.2,
+"end": 92.36,
+"p": 0.997
+},
+{
+"text": "vida",
+"start": 92.36,
+"end": 92.62,
+"p": 0.999
+},
+{
+"text": "como",
+"start": 92.62,
+"end": 92.88,
+"p": 0.902
+},
+{
+"text": "conhecemos",
+"start": 92.88,
+"end": 93.42,
+"p": 0.943
+},
+{
+"text": "deixaria",
+"start": 93.42,
+"end": 93.98,
+"p": 0.986
+},
+{
+"text": "de",
+"start": 93.98,
+"end": 94.16,
+"p": 0.992
+},
+{
+"text": "existir.",
+"start": 94.16,
+"end": 94.68,
+"p": 0.999
+},
+{
+"text": "Não",
+"start": 95.2,
+"end": 95.38,
+"p": 0.995
+},
+{
+"text": "importaria",
+"start": 95.38,
+"end": 95.96,
+"p": 0.989
+},
+{
+"text": "onde",
+"start": 95.96,
+"end": 96.2,
+"p": 0.985
+},
+{
+"text": "você",
+"start": 96.2,
+"end": 96.5,
+"p": 0.97
+},
+{
+"text": "estivesse.",
+"start": 96.5,
+"end": 96.86,
+"p": 0.994
+},
+{
+"text": "A",
+"start": 97.36,
+"end": 97.5,
+"p": 0.995
+},
+{
+"text": "ameaça",
+"start": 97.5,
+"end": 97.96,
+"p": 0.986
+},
+{
+"text": "estaria",
+"start": 97.96,
+"end": 98.48,
+"p": 0.992
+},
+{
+"text": "ao",
+"start": 98.48,
+"end": 98.6,
+"p": 0.999
+},
+{
+"text": "redor",
+"start": 98.6,
+"end": 98.86,
+"p": 0.997
+},
+{
+"text": "de",
+"start": 98.86,
+"end": 99.04,
+"p": 0.998
+},
+{
+"text": "todo",
+"start": 99.04,
+"end": 99.22,
+"p": 0.987
+},
+{
+"text": "o",
+"start": 99.22,
+"end": 99.44,
+"p": 0.984
+},
+{
+"text": "planeta.",
+"start": 99.44,
+"end": 99.74,
+"p": 0.996
+},
+{
+"text": "E",
+"start": 100.48,
+"end": 100.66,
+"p": 0.99
+},
+{
+"text": "tudo",
+"start": 100.66,
+"end": 100.84,
+"p": 0.999
+},
+{
+"text": "teria",
+"start": 100.84,
+"end": 101.1,
+"p": 0.988
+},
+{
+"text": "começado",
+"start": 101.1,
+"end": 101.72,
+"p": 0.996
+},
+{
+"text": "com",
+"start": 101.72,
+"end": 101.88,
+"p": 0.998
+},
+{
+"text": "uma",
+"start": 101.88,
+"end": 102.04,
+"p": 0.997
+},
+{
+"text": "única",
+"start": 102.04,
+"end": 102.32,
+"p": 0.998
+},
+{
+"text": "explosão.",
+"start": 102.32,
+"end": 102.84,
+"p": 0.998
+},
+{
+"text": "Mas",
+"start": 103.52,
+"end": 104.16,
+"p": 0.984
+},
+{
+"text": "aqui",
+"start": 104.16,
+"end": 104.44,
+"p": 0.934
+},
+{
+"text": "vem",
+"start": 104.44,
+"end": 104.64,
+"p": 0.984
+},
+{
+"text": "a",
+"start": 104.64,
+"end": 104.76,
+"p": 0.997
+},
+{
+"text": "parte",
+"start": 104.76,
+"end": 105.02,
+"p": 0.999
+},
+{
+"text": "mais",
+"start": 105.02,
+"end": 105.22,
+"p": 0.999
+},
+{
+"text": "interessante.",
+"start": 105.22,
+"end": 105.72,
+"p": 0.996
+},
+{
+"text": "Essa",
+"start": 106.58,
+"end": 106.86,
+"p": 0.984
+},
+{
+"text": "história",
+"start": 106.86,
+"end": 107.26,
+"p": 0.999
+},
+{
+"text": "não",
+"start": 107.26,
+"end": 107.44,
+"p": 0.999
+},
+{
+"text": "é",
+"start": 107.44,
+"end": 107.56,
+"p": 0.999
+},
+{
+"text": "completamente",
+"start": 107.56,
+"end": 108.1,
+"p": 0.989
+},
+{
+"text": "inventada.",
+"start": 108.1,
+"end": 108.92,
+"p": 0.999
+},
+{
+"text": "Durante",
+"start": 109.52,
+"end": 109.96,
+"p": 0.993
+},
+{
+"text": "o",
+"start": 109.96,
+"end": 110.08,
+"p": 0.999
+},
+{
+"text": "desenvolvimento",
+"start": 110.08,
+"end": 110.98,
+"p": 0.998
+},
+{
+"text": "da",
+"start": 110.98,
+"end": 111.14,
+"p": 0.995
+},
+{
+"text": "primeira",
+"start": 111.14,
+"end": 111.46,
+"p": 0.973
+},
+{
+"text": "bomba",
+"start": 111.46,
+"end": 112.06,
+"p": 0.978
+},
+{
+"text": "atômica,",
+"start": 112.06,
+"end": 112.66,
+"p": 0.67
+},
+{
+"text": "cientistas",
+"start": 112.94,
+"end": 113.64,
+"p": 0.95
+},
+{
+"text": "do",
+"start": 113.64,
+"end": 113.88,
+"p": 0.996
+},
+{
+"text": "projeto",
+"start": 113.88,
+"end": 114.3,
+"p": 0.94
+},
+{
+"text": "Manhattan",
+"start": 114.3,
+"end": 114.82,
+"p": 0.98
+},
+{
+"text": "realmente",
+"start": 114.82,
+"end": 115.52,
+"p": 0.985
+},
+{
+"text": "investigaram",
+"start": 115.52,
+"end": 116.48,
+"p": 0.989
+},
+{
+"text": "a",
+"start": 116.48,
+"end": 116.82,
+"p": 0.996
+},
+{
+"text": "possibilidade",
+"start": 116.82,
+"end": 117.5,
+"p": 0.999
+},
+{
+"text": "de",
+"start": 117.5,
+"end": 117.66,
+"p": 0.998
+},
+{
+"text": "uma",
+"start": 117.66,
+"end": 117.76,
+"p": 0.999
+},
+{
+"text": "explosão",
+"start": 117.76,
+"end": 118.24,
+"p": 0.997
+},
+{
+"text": "nuclear",
+"start": 118.24,
+"end": 118.56,
+"p": 0.842
+},
+{
+"text": "incendiar",
+"start": 118.56,
+"end": 119.42,
+"p": 0.721
+},
+{
+"text": "a",
+"start": 119.42,
+"end": 119.56,
+"p": 0.908
+},
+{
+"text": "atmosfera.",
+"start": 119.56,
+"end": 120.18,
+"p": 0.994
+},
+{
+"text": "O",
+"start": 120.76,
+"end": 120.92,
+"p": 0.994
+},
+{
+"text": "medo",
+"start": 120.92,
+"end": 121.2,
+"p": 0.982
+},
+{
+"text": "era",
+"start": 121.2,
+"end": 121.6,
+"p": 0.998
+},
+{
+"text": "que",
+"start": 121.6,
+"end": 121.78,
+"p": 0.999
+},
+{
+"text": "reações",
+"start": 121.78,
+"end": 122.16,
+"p": 0.969
+},
+{
+"text": "nucleares",
+"start": 122.16,
+"end": 122.78,
+"p": 0.994
+},
+{
+"text": "envolvendo",
+"start": 122.78,
+"end": 123.38,
+"p": 0.992
+},
+{
+"text": "o",
+"start": 123.38,
+"end": 123.48,
+"p": 0.719
+},
+{
+"text": "nitrogênio",
+"start": 123.48,
+"end": 124.06,
+"p": 0.886
+},
+{
+"text": "pudessem",
+"start": 124.06,
+"end": 124.74,
+"p": 0.99
+},
+{
+"text": "se",
+"start": 124.74,
+"end": 124.78,
+"p": 0.996
+},
+{
+"text": "tornar",
+"start": 124.78,
+"end": 125.1,
+"p": 0.996
+},
+{
+"text": "autossustentáveis.",
+"start": 125.1,
+"end": 126.4,
+"p": 0.94
+},
+{
+"text": "Mas",
+"start": 127.18,
+"end": 127.7,
+"p": 0.997
+},
+{
+"text": "os",
+"start": 127.7,
+"end": 127.88,
+"p": 0.978
+},
+{
+"text": "cálculos",
+"start": 127.88,
+"end": 128.24,
+"p": 0.997
+},
+{
+"text": "mostraram",
+"start": 128.24,
+"end": 128.86,
+"p": 0.982
+},
+{
+"text": "que",
+"start": 128.86,
+"end": 128.96,
+"p": 0.999
+},
+{
+"text": "isso",
+"start": 128.96,
+"end": 129.16,
+"p": 0.998
+},
+{
+"text": "não",
+"start": 129.16,
+"end": 129.36,
+"p": 1.0
+},
+{
+"text": "aconteceria.",
+"start": 129.36,
+"end": 130.18,
+"p": 0.995
+},
+{
+"text": "As",
+"start": 130.82,
+"end": 131.06,
+"p": 0.991
+},
+{
+"text": "reações",
+"start": 131.06,
+"end": 131.46,
+"p": 0.998
+},
+{
+"text": "não",
+"start": 131.46,
+"end": 131.74,
+"p": 0.999
+},
+{
+"text": "conseguiriam",
+"start": 131.74,
+"end": 132.4,
+"p": 0.995
+},
+{
+"text": "liberar",
+"start": 132.4,
+"end": 132.76,
+"p": 0.999
+},
+{
+"text": "energia",
+"start": 132.76,
+"end": 133.12,
+"p": 0.995
+},
+{
+"text": "suficiente",
+"start": 133.12,
+"end": 133.76,
+"p": 0.954
+},
+{
+"text": "para",
+"start": 133.76,
+"end": 134.14,
+"p": 0.993
+},
+{
+"text": "sustentar",
+"start": 134.14,
+"end": 134.74,
+"p": 0.994
+},
+{
+"text": "uma",
+"start": 134.74,
+"end": 134.98,
+"p": 0.999
+},
+{
+"text": "reação",
+"start": 134.98,
+"end": 135.38,
+"p": 0.998
+},
+{
+"text": "em",
+"start": 135.38,
+"end": 135.6,
+"p": 0.934
+},
+{
+"text": "cadeia",
+"start": 135.6,
+"end": 136.0,
+"p": 0.999
+},
+{
+"text": "na",
+"start": 136.0,
+"end": 136.1,
+"p": 0.993
+},
+{
+"text": "atmosfera.",
+"start": 136.1,
+"end": 136.78,
+"p": 0.999
+},
+{
+"text": "Portanto,",
+"start": 137.46,
+"end": 138.26,
+"p": 0.984
+},
+{
+"text": "a",
+"start": 138.42,
+"end": 138.5,
+"p": 0.997
+},
+{
+"text": "possibilidade",
+"start": 138.5,
+"end": 139.24,
+"p": 1.0
+},
+{
+"text": "de",
+"start": 139.24,
+"end": 139.4,
+"p": 1.0
+},
+{
+"text": "incendiar",
+"start": 139.4,
+"end": 139.92,
+"p": 0.966
+},
+{
+"text": "o",
+"start": 139.92,
+"end": 140.06,
+"p": 0.636
+},
+{
+"text": "planeta",
+"start": 140.06,
+"end": 140.46,
+"p": 0.994
+},
+{
+"text": "dessa",
+"start": 140.46,
+"end": 140.74,
+"p": 0.936
+},
+{
+"text": "maneira",
+"start": 140.74,
+"end": 141.26,
+"p": 0.997
+},
+{
+"text": "foi",
+"start": 141.26,
+"end": 141.54,
+"p": 0.964
+},
+{
+"text": "descartada",
+"start": 141.54,
+"end": 142.34,
+"p": 0.996
+},
+{
+"text": "pelos",
+"start": 142.34,
+"end": 142.58,
+"p": 0.956
+},
+{
+"text": "cientistas.",
+"start": 142.58,
+"end": 143.34,
+"p": 0.986
+},
+{
+"text": "O",
+"start": 144.1,
+"end": 144.24,
+"p": 0.995
+},
+{
+"text": "mais",
+"start": 144.24,
+"end": 144.52,
+"p": 0.999
+},
+{
+"text": "assustador",
+"start": 144.52,
+"end": 145.3,
+"p": 0.996
+},
+{
+"text": "é",
+"start": 145.3,
+"end": 145.62,
+"p": 0.992
+},
+{
+"text": "que",
+"start": 145.62,
+"end": 145.82,
+"p": 1.0
+},
+{
+"text": "antes",
+"start": 145.82,
+"end": 146.2,
+"p": 0.356
+},
+{
+"text": "de",
+"start": 146.2,
+"end": 146.4,
+"p": 0.994
+},
+{
+"text": "explodirem",
+"start": 146.4,
+"end": 146.94,
+"p": 0.991
+},
+{
+"text": "a",
+"start": 146.94,
+"end": 146.98,
+"p": 0.995
+},
+{
+"text": "primeira",
+"start": 146.98,
+"end": 147.26,
+"p": 0.949
+},
+{
+"text": "bomba",
+"start": 147.26,
+"end": 147.64,
+"p": 0.996
+},
+{
+"text": "atômica,",
+"start": 147.64,
+"end": 148.1,
+"p": 0.991
+},
+{
+"text": "eles",
+"start": 148.3,
+"end": 148.42,
+"p": 0.998
+},
+{
+"text": "realmente",
+"start": 148.42,
+"end": 148.94,
+"p": 1.0
+},
+{
+"text": "precisaram",
+"start": 148.94,
+"end": 149.74,
+"p": 0.985
+},
+{
+"text": "investigar",
+"start": 149.74,
+"end": 150.38,
+"p": 0.997
+},
+{
+"text": "se",
+"start": 150.38,
+"end": 150.5,
+"p": 0.999
+},
+{
+"text": "poderiam",
+"start": 150.5,
+"end": 150.98,
+"p": 0.997
+},
+{
+"text": "destruir",
+"start": 150.98,
+"end": 151.6,
+"p": 0.988
+},
+{
+"text": "o",
+"start": 151.6,
+"end": 151.7,
+"p": 0.996
+},
+{
+"text": "mundo",
+"start": 151.7,
+"end": 151.98,
+"p": 0.999
+},
+{
+"text": "com",
+"start": 151.98,
+"end": 152.22,
+"p": 0.999
+},
+{
+"text": "ela.",
+"start": 152.22,
+"end": 152.5,
+"p": 0.998
+},
+{
+"text": "E",
+"start": 153.2,
+"end": 153.4,
+"p": 0.977
+},
+{
+"text": "essa",
+"start": 153.4,
+"end": 153.64,
+"p": 0.972
+},
+{
+"text": "é",
+"start": 153.64,
+"end": 153.78,
+"p": 0.997
+},
+{
+"text": "uma",
+"start": 153.78,
+"end": 153.92,
+"p": 0.998
+},
+{
+"text": "das",
+"start": 153.92,
+"end": 154.08,
+"p": 0.992
+},
+{
+"text": "histórias",
+"start": 154.08,
+"end": 154.58,
+"p": 0.999
+},
+{
+"text": "mais",
+"start": 154.58,
+"end": 154.76,
+"p": 0.997
+},
+{
+"text": "surpreendentes",
+"start": 154.76,
+"end": 155.8,
+"p": 0.994
+},
+{
+"text": "da",
+"start": 155.8,
+"end": 155.98,
+"p": 0.996
+},
+{
+"text": "ciência.",
+"start": 155.98,
+"end": 156.46,
+"p": 0.992
+}
+]
+}

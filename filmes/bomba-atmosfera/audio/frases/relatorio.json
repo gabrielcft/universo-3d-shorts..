@@ -53,5 +53,95 @@
   "nota": 0.976,
   "acerto": 1.0,
   "ouvido": "Imagine os cientistas observando os instrumentos enquanto tentam entender o que está acontecendo."
+ },
+ "noticias": {
+  "nota": 0.988,
+  "acerto": 1.0,
+  "ouvido": "As notícias começam a se espalhar."
+ },
+ "pessoas": {
+  "nota": 0.993,
+  "acerto": 1.0,
+  "ouvido": "Pessoas saem de suas casas e olham para o céu, enquanto governos tentam descobrir se existe alguma maneira de impedir o fenômeno."
+ },
+ "abrigos": {
+  "nota": 0.986,
+  "acerto": 1.0,
+  "ouvido": "Se a reação continuasse se espalhando, não haveria montanhas, oceanos ou abrigos capazes de proteger a humanidade."
+ },
+ "perigo": {
+  "nota": 0.966,
+  "acerto": 1.0,
+  "ouvido": "O planeta inteiro estaria em perigo."
+ },
+ "descontrolada": {
+  "nota": 0.991,
+  "acerto": 1.0,
+  "ouvido": "Agora, imagine o que aconteceria se a atmosfera realmente entrasse em uma reação nuclear descontrolada."
+ },
+ "superficie": {
+  "nota": 0.981,
+  "acerto": 1.0,
+  "ouvido": "A energia liberada poderia transformar completamente as condições da superfície terrestre."
+ },
+ "vida": {
+  "nota": 0.94,
+  "acerto": 1.0,
+  "ouvido": "A vida como conhecemos deixaria de existir."
+ },
+ "onde": {
+  "nota": 0.982,
+  "acerto": 1.0,
+  "ouvido": "Não importaria onde você estivesse. A ameaça estaria ao redor de todo o planeta."
+ },
+ "unica": {
+  "nota": 0.941,
+  "acerto": 1.0,
+  "ouvido": "e tudo teria começado com uma única explosão."
+ },
+ "interessante": {
+  "nota": 0.933,
+  "acerto": 1.0,
+  "ouvido": "Mas aqui vem a parte mais interessante."
+ },
+ "inventada": {
+  "nota": 0.985,
+  "acerto": 1.0,
+  "ouvido": "Essa história não é completamente inventada."
+ },
+ "manhattan": {
+  "nota": 0.976,
+  "acerto": 1.0,
+  "ouvido": "Durante o desenvolvimento da primeira bomba atômica, cientistas do projeto Manhattan realmente investigaram a possibilidade de uma explosão nuclear incendiar a atmosfera."
+ },
+ "nitrogenio": {
+  "nota": 0.945,
+  "acerto": 1.0,
+  "ouvido": "O medo era que reações nucleares envolvendo o nitrogênio pudessem se tornar autossustentáveis."
+ },
+ "calculos": {
+  "nota": 0.945,
+  "acerto": 1.0,
+  "ouvido": "Mas os cálculos mostraram que isso não aconteceria."
+ },
+ "cadeia": {
+  "nota": 0.982,
+  "acerto": 1.0,
+  "ouvido": "As reações não conseguiriam liberar energia suficiente para sustentar uma reação em cadeia na atmosfera."
+ },
+ "descartada": {
+  "nota": 0.97,
+  "acerto": 1.0,
+  "ouvido": "Portanto, a possibilidade de incendiar o planeta dessa maneira foi descartada pelos cientistas."
+ },
+ "assustador": {
+  "nota": 0.99,
+  "acerto": 1.0,
+  "ouvido": "O mais assustador é que, antes de explodirem a primeira bomba atômica, eles realmente precisaram investigar se poderiam destruir o mundo com ela."
+ },
+ "final": {
+  "nota": 0.964,
+  "acerto": 1.0,
+  "ouvido": "E essa é uma das histórias mais surpreendentes da ciência."
  }
 }
