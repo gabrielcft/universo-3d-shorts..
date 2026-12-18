@@ -60,16 +60,17 @@ export function airAt(a: Air, t: number, o2: number, box = 30) {
 }
 
 // ---------------- chamas ----------------
-export type Flames = { centers: V3[]; per: number; ph: Float32Array; jit: Float32Array; data: ParticleData; scale: number[] };
-export function makeFlames(centers: V3[], per = 90, seed = 5, scale: number[] = []): Flames {
+export type Flames = { centers: V3[]; per: number; ph: Float32Array; jit: Float32Array; data: ParticleData; scale: number[]; gas?: boolean };
+export function makeFlames(centers: V3[], per = 90, seed = 5, scale: number[] = [], gas = false): Flames {
   const R = rng(seed);
   const n = centers.length * per;
   const ph = new Float32Array(n), jit = new Float32Array(n * 2);
   for (let i = 0; i < n; i++) { ph[i] = R(); jit.set([gauss(R), gauss(R)], i * 2); }
-  return { centers, per, ph, jit, data: empty(n), scale: centers.map((_, i) => scale[i] ?? 1) };
+  return { centers, per, ph, jit, data: empty(n), scale: centers.map((_, i) => scale[i] ?? 1), gas };
 }
 const FC = ['#fff6d8', '#ffd36b', '#ff9a2a', '#ff5a1a', '#a01a08'].map(hexRGB);
-const fcol = (u: number) => { const x = Math.min(0.999, u) * (FC.length - 1), i = Math.floor(x), f = x - i; return FC[i].map((c, k) => c + (FC[i + 1][k] - c) * f); };
+const GC = ['#e8f4ff', '#7fc0ff', '#2f6dff', '#3a2fd0', '#1a0a60'].map(hexRGB);
+const fcol = (u: number, P = FC) => { const x = Math.min(0.999, u) * (P.length - 1), i = Math.floor(x), f = x - i; return P[i].map((c, k) => c + (P[i + 1][k] - c) * f); };
 /** strength(i) = força da chama i (0 apagada .. 1 acesa); smoke(i) = fumaça depois de apagar */
 export function flamesAt(f: Flames, t: number, strength: (i: number) => number, smoke: (i: number) => number = () => 0, h = 1) {
   const { centers, per, ph, jit, data, scale } = f;
@@ -86,7 +87,7 @@ export function flamesAt(f: Flames, t: number, strength: (i: number) => number, 
         data.position[q] = cx + jit[i * 2] * w + Math.sin(t * 7 + ph[i] * 9) * 0.03 * sc * u;
         data.position[q + 1] = cy + hh;
         data.position[q + 2] = cz + jit[i * 2 + 1] * w;
-        const col = fcol(u);
+        const col = fcol(u, f.gas ? GC : FC);
         const b = s * (1 - u) * 0.55;
         data.color[q] = col[0] * b; data.color[q + 1] = col[1] * b; data.color[q + 2] = col[2] * b;
         data.size[i] = sc * (0.16 * (1 - u * 0.7)) * (0.5 + 0.5 * s);

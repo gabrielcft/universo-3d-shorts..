@@ -6,7 +6,7 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/700.css';
 import '@fontsource/inter/800.css';
 import '@fontsource/jetbrains-mono/500.css';
-import { Scenes, shotAt, GONE, BACK } from './three/Scenes';
+import { Scenes, shotAt, SHOTS, HITS, DAY, MONTAGE_STEP } from './three/Scenes';
 import { Post } from './three/Post';
 import { Overlay } from './ui/Overlay';
 import { FPS, VO_END, TAIL, clamp01 } from './timeline';
@@ -22,22 +22,30 @@ export const Film: React.FC = () => {
   useEffect(() => { document.fonts.ready.then(() => continueRender(handle)); }, [handle]);
 
   // clarões nos momentos de impacto
-  const flashes = [GONE(), BACK()];
-  const flash = Math.max(0, ...flashes.map((f) => (t >= f ? Math.exp(-(t - f) * 6) : 0))) * 0.55;
-  const fadeIn = clamp01(t / 0.6);
+  const flash = Math.max(0, ...HITS().map((f) => (t >= f ? Math.exp(-(t - f) * 6) : 0))) * 0.55;
+  const fadeIn = clamp01(t / 0.4);
   const fadeOut = clamp01((VO_END + TAIL - t) / 1.2);
   const shot = shotAt(t);
-  // planos com a Terra de perto pedem menos bloom
-  const isStar = ['earth-title', 'earth-wide', 'earth-pressure', 'earth-final', 'plane', 'blood', 'ocean'].includes(shot.id);
-  const bloom = isStar ? 0.4 : 0.55;
+  // transição em cada corte: entra com zoom + desfoque rápido + clarão leve
+  const sinceCut = shot.id === 'montage' ? Math.min(shot.local, shot.local % MONTAGE_STEP) : shot.local;
+  const tr = Math.exp(-sinceCut * 9);
+  const zoom = 1 + 0.12 * tr;
+  const blur = 7 * tr;
+  const cutFlash = 0.22 * Math.exp(-sinceCut * 14);
+  const day = DAY.includes(shot.id);
+  const isStar = ['earth-title', 'earth-people', 'earth-pressure', 'zoomout', 'earth-final', 'blood', 'ocean', 'ocean-suffer', 'flights', 'flame-globe', 'globe-out', 'earth-alert'].includes(shot.id);
+  const bloom = day ? 0.22 : isStar ? 0.4 : 0.55;
+  void SHOTS;
 
   return (
     <AbsoluteFill style={{ background: '#000' }}>
+      <AbsoluteFill style={{ transform: `scale(${zoom})`, filter: blur > 0.3 ? `blur(${blur.toFixed(1)}px)` : undefined }}>
       <ThreeCanvas width={width} height={height} dpr={DPR} gl={{ antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: true }}>
         <Scenes t={t} />
-        <Post t={t} bloom={bloom} threshold={isStar ? 0.86 : 0.8} radius={isStar ? 0.4 : 0.55} fade={fadeIn * fadeOut} />
+        <Post t={t} bloom={bloom} threshold={day ? 0.95 : isStar ? 0.86 : 0.8} radius={isStar ? 0.4 : 0.55} fade={fadeIn * fadeOut} />
       </ThreeCanvas>
-      <AbsoluteFill style={{ background: '#fff', opacity: flash, mixBlendMode: 'screen' }} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: '#fff', opacity: Math.min(0.8, flash + cutFlash), mixBlendMode: 'screen' }} />
       <Overlay t={t} />
     </AbsoluteFill>
   );

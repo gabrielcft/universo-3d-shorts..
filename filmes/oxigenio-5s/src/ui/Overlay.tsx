@@ -106,7 +106,7 @@ const Title: React.FC<{ t: number }> = ({ t }) => {
 
 /** composição do ar (o O₂ zera quando some) */
 const AirMix: React.FC<{ t: number }> = ({ t }) => {
-  const a = B('imagine') + 0.4, b = B('suficientes') - 0.1;
+  const a = W('imagine', 'todo') + 0.1, b = B('respirando') - 0.1;
   const o2 = O2(t) * 21;
   return (
     <Enter t={t} a={a} b={b} style={{ top: 330, left: 60, right: 60 }}>
@@ -138,7 +138,7 @@ const Reserve: React.FC<{ t: number }> = ({ t }) => (
 );
 
 const Barometer: React.FC<{ t: number }> = ({ t }) => {
-  const a = B('pressao') - 0.05, b = B('chamas') - 0.1;
+  const a = B('pressao') - 0.05, b = B('ouvidos') - 0.1;
   const o = win(t, a, b, 0.3, 0.3);
   if (o <= 0) return null;
   const drop = phase(t, W('pressao', 'cairia') - 0.2, W('pressao', 'drasticamente') + 0.8);
@@ -160,11 +160,36 @@ const Barometer: React.FC<{ t: number }> = ({ t }) => {
           </div>
         </div>
         <div style={{ fontFamily: BODY, fontSize: 30, color: C.gold, marginTop: 10, opacity: at(t, W('pressao', 'aproximadamente') - 0.2) }}>≈ subir de repente a ~2.000 m de altitude</div>
-        <div style={{ display: 'flex', gap: 14, marginTop: 14, opacity: at(t, W('ouvidos', 'ouvidos') - 0.2) }}>
-          <Tag color={C.orange} size={26}>DOR NOS OUVIDOS</Tag>
-          <Tag color={C.orange} size={26} >{t > W('ouvidos', 'animais') - 0.2 ? 'ANIMAIS TAMBÉM' : '...'}</Tag>
-        </div>
       </Panel>
+    </div>
+  );
+};
+
+/** contador de pessoas no planeta */
+const People: React.FC<{ t: number }> = ({ t }) => {
+  const a = B('suficientes') - 0.05, b = B('ninguem') - 0.1;
+  const o = win(t, a, b, 0.25, 0.3);
+  if (o <= 0) return null;
+  const n = lerp(0, 8, phase(t, a + 0.3, a + 1.6, ease.out));
+  const k = ease.outBack(clamp01((t - a) / 0.5));
+  return (
+    <div style={{ position: 'absolute', top: 300, left: 0, right: 0, textAlign: 'center', opacity: o }}>
+      <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 6, color: C.dim }}>HUMANIDADE</div>
+      <div style={{ fontFamily: HEAD, fontSize: 160, lineHeight: 1.05, color: C.white, transform: `scale(${0.7 + 0.3 * k})`, textShadow: '0 0 40px rgba(0,0,0,.8)' }}>{fmt(n, 1)} <span style={{ fontSize: 90 }}>BILHÕES</span></div>
+      <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 5, color: C.white }}>DE PESSOAS</div>
+    </div>
+  );
+};
+/** "?!" quando a pessoa percebe que o ar não tem oxigênio */
+const Huh: React.FC<{ t: number }> = ({ t }) => {
+  const a = W('respirando', 'perceber') - 0.05, b = B('suficientes') - 0.1;
+  const o = win(t, a, b, 0.1, 0.25);
+  if (o <= 0) return null;
+  const k = ease.outBack(clamp01((t - a) / 0.35));
+  return (
+    <div style={{ position: 'absolute', top: 360, left: 0, right: 0, textAlign: 'center', opacity: o }}>
+      <div style={{ display: 'inline-block', fontFamily: HEAD, fontSize: 200, color: C.red, transform: `scale(${k}) rotate(${Math.sin(t * 20) * 4}deg)`, textShadow: '0 8px 0 rgba(0,0,0,.35)' }}>?!</div>
+      <div style={{ marginTop: 10, opacity: at(t, W('respirando', 'não') - 0.1) }}><Tag color={C.red} size={40} solid>AR SEM <O2t /></Tag></div>
     </div>
   );
 };
@@ -196,7 +221,7 @@ const BigCount: React.FC<{ t: number; a: number; b: number; top?: string; mid: R
   );
 };
 const Engine: React.FC<{ t: number }> = ({ t }) => {
-  const a = W('motores', 'motores') - 0.15, b = B('ceu') - 0.1;
+  const a = W('motores', 'porque') - 0.1, b = B('ceu') - 0.1;
   const fail = at(t, W('motores', 'falhar') - 0.1);
   return (
     <Enter t={t} a={a} b={b} style={{ top: 330, left: 60, right: 60 }}>
@@ -357,7 +382,15 @@ export const Overlay: React.FC<{ t: number }> = ({ t }) => (
     <Clock t={t} />
     <Title t={t} />
     <AirMix t={t} />
-    <Center t={t} a={B('suficientes') - 0.05} b={B('ninguem') - 0.1} top={360}><Tag color={C.gold} size={36}>5 SEGUNDOS BASTAM?</Tag></Center>
+    <People t={t} />
+    <Center t={t} a={W('suficientes', 'destruir') - 0.1} b={B('ninguem') - 0.1} top={640}><Tag color={C.red} size={40} solid>5 SEGUNDOS BASTAM?</Tag></Center>
+    <Huh t={t} />
+    <Center t={t} a={W('ouvidos', 'desconforto') - 0.1} b={W('ouvidos', 'animais') - 0.3} top={1180}><Tag color={C.red} size={40} solid>PRESSÃO NOS OUVIDOS</Tag></Center>
+    <Center t={t} a={W('ouvidos', 'animais') - 0.15} b={B('comeco') - 0.1} top={1180}><Tag color={C.orange} size={40} solid>ANIMAIS TAMBÉM</Tag></Center>
+    <Center t={t} a={B('comeco') - 0.05} b={B('chamas') - 0.1} top={420}><div style={{ fontFamily: HEAD, fontSize: 120, color: C.white, textShadow: '0 0 40px rgba(0,0,0,.9)' }}>APENAS O <span style={{ color: C.red }}>COMEÇO</span></div></Center>
+    <Center t={t} a={W('motores', 'falhar') - 0.1} b={W('motores', 'porque') - 0.15} top={1180}><Tag color={C.red} size={44} solid>MOTORES FALHANDO</Tag></Center>
+    <Center t={t} a={W('cairiam', 'não') - 0.1} b={B('pilotos') - 0.1} top={1180}><Tag color={C.green} size={44} solid>NÃO CAEM NA HORA</Tag></Center>
+    <Center t={t} a={W('pilotos', 'sustentação') - 0.1} b={W('pilotos', 'pilotos') - 0.4} top={1180}><Tag color={C.green} size={40}>↑ SUSTENTAÇÃO DAS ASAS</Tag></Center>
     <Center t={t} a={W('ninguem', 'ninguém') - 0.1} b={B('reserva') - 0.1} top={360}><Tag color={C.green} size={36} solid>NINGUÉM MORRE NA HORA</Tag></Center>
     <Reserve t={t} />
     <Barometer t={t} />

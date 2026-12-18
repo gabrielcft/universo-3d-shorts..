@@ -1,0 +1,8 @@
+[
+ {"id":"intro","prompt":"suspenseful cinematic trailer intro, ticking clock pulse, deep pulsing synth bass, rising tension, modern documentary, no vocals","dur":24,"seeds":[1,2]},
+ {"id":"pessoas","prompt":"upbeat curious electronic science explainer music, plucky synth arpeggio, punchy drums, groovy bass, 115 bpm, fun and energetic, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"chamas","prompt":"intense driving epic hybrid trailer music, taiko drums, urgent staccato strings ostinato, powerful action, 120 bpm, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"avioes","prompt":"tense high-stakes electronic thriller music, pulsing sub bass, fast ticking hi-hats, suspense building, cinematic, 125 bpm, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"oceanos","prompt":"mysterious underwater electronic music, deep bubbly synths, steady downtempo beat, sense of wonder, cinematic, no vocals","dur":30,"seeds":[1,2]},
+ {"id":"volta","prompt":"uplifting triumphant energetic electronic pop instrumental, bright synth chords, driving four on the floor beat, hopeful and euphoric, 124 bpm, no vocals","dur":30,"seeds":[1,2]}
+]
