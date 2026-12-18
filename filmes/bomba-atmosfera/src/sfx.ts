@@ -62,7 +62,7 @@ export function cues(): Cue[] {
   add(S('bunker-sci') + 0.2, 'geiger', 0.35, { len: 3, fade: 0.4 });
   add(W('cientistas', 'assustador') - 0.1, 'gasp', 0.55);
   add(W('cientistas', 'assustador') - 0.05, 'sting-bold-short', 0.45);
-  add(W('cientistas', 'reação') - 0.1, 'klaxon', 0.4);
+  // removido a pedido:   add(W('cientistas', 'reação') - 0.1, 'klaxon', 0.4);
   add(S('sky-ignite') + 0.1, 'fire-roar', 0.55);
   add(S('sky-ignite') + 0.3, 'fire-large', 0.45, { len: 3, fade: 0.6 });
   // e se não parar?
@@ -110,8 +110,8 @@ export function cues(): Cue[] {
   add(S('control-room') + 0.2, 'keyboard-typing-quick-medium', 0.3);
   add(S('monitor') + 0.1, 'digital-scan-clear', 0.4);
   add(S('monitor') + 0.5, 'data-progress-short', 0.4);
-  add(S('monitor') + 1.6, 'klaxon', 0.4);
-  add(S('control-room2') + 0.1, 'siren', 0.25, { len: 3, fade: 0.6 });
+  // removido a pedido:   add(S('monitor') + 1.6, 'klaxon', 0.4);
+  // removido a pedido:   add(S('control-room2') + 0.1, 'siren', 0.25, { len: 3, fade: 0.6 });
   // notícias
   add(S('tv-news') + 0.05, 'digital-static', 0.35);
   add(S('tv-news') + 0.2, 'sting-tech-short', 0.45);
@@ -121,11 +121,11 @@ export function cues(): Cue[] {
   amb(S('houses'), S('war-room'), 'crowd-panic', 0.35);
   add(S('houses') + 0.15, 'mechanical-latch-light', 0.4);
   add(S('houses') + 0.25, 'props-doorbell', 0.0);
-  add(S('houses') + 0.4, 'siren-pass', 0.35);
+  // removido a pedido:   add(S('houses') + 0.4, 'siren-pass', 0.35);
   add(W('pessoas', 'olham') - 0.1, 'gasp', 0.4);
   // governo
   add(S('war-room') + 0.1, 'digital-power-up', 0.4);
-  add(S('war-room') + 0.2, 'klaxon', 0.3);
+  // removido a pedido:   add(S('war-room') + 0.2, 'klaxon', 0.3);
   add(S('war-earth') + 0.05, 'digital-scan-clear', 0.45);
   add(S('war-earth') + 0.3, 'data-countup-medium', 0.45);
   // sem refúgio
